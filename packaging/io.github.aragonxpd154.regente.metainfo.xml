@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Metadados AppStream: é daqui que a loja Programas/Software do Zorin OS
+     tira licença, descrição, capturas de tela e notas de versão do Regente. -->
+<component type="desktop-application">
+  <id>io.github.aragonxpd154.regente</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+
+  <name>Regente</name>
+  <summary>Manage NetVX and FlexiCoder video networking chassis on Linux</summary>
+  <summary xml:lang="pt-BR">Gerência de NetVX e FlexiCoder no Linux</summary>
+  <summary xml:lang="pt">Gerência de NetVX e FlexiCoder no Linux</summary>
+
+  <developer id="io.github.aragonxpd154">
+    <name>Marcos Santos</name>
+  </developer>
+
+  <description>
+    <p>
+      Regente is a native GTK4 / libadwaita element manager for NetVX and FlexiCoder
+      encoders, decoders and multiplexers. It talks SNMP directly to the chassis and builds
+      its screens from the NetVX MIB that the user imports.
+    </p>
+    <ul>
+      <li>Chassis view with modules, status, LEDs and current alarms</li>
+      <li>Cross-connections by drag and drop, with backups (revertive/secondary), failover and failback</li>
+      <li>SNMP trap receiver with severities, auto-acknowledge, history and desktop notifications</li>
+      <li>Opens Vidiem EM .vr backups, compares them with a live chassis and restores the differences</li>
+      <li>Saves .vr backups from a live chassis</li>
+    </ul>
+    <p>
+      NetVX, FlexiCoder and Vidiem are trademarks of their owners. Regente is an independent
+      project and does not ship any vendor file.
+    </p>
+    <p xml:lang="pt-BR">
+      O Regente é um gerenciador nativo (GTK4 / libadwaita) de encoders, decoders e
+      multiplexadores NetVX e FlexiCoder. Fala SNMP direto com o chassi e monta as telas a
+      partir da MIB do NetVX que o usuário importa.
+    </p>
+    <ul xml:lang="pt-BR">
+      <li>Chassi com módulos, status, LEDs e alarmes atuais</li>
+      <li>Cross-conexões arrastando a origem até o destino, com reservas, failover e failback</li>
+      <li>Receptor de traps com severidade, reconhecimento automático, histórico e notificações</li>
+      <li>Abre backups .vr do Vidiem EM, compara com o equipamento e restaura as diferenças</li>
+      <li>Salva backups .vr de um equipamento em operação</li>
+    </ul>
+    <p xml:lang="pt-BR">
+      NetVX, FlexiCoder e Vidiem são marcas de seus donos. O Regente é um projeto
+      independente e não inclui arquivos dos fabricantes.
+    </p>
+  </description>
+
+  <launchable type="desktop-id">io.github.aragonxpd154.regente.desktop</launchable>
+  <provides>
+    <binary>regente</binary>
+    <mediatype>application/x-vidiem-backup</mediatype>
+  </provides>
+
+  <url type="homepage">https://github.com/aragonxpd154/regente</url>
+  <url type="bugtracker">https://github.com/aragonxpd154/regente/issues</url>
+  <url type="vcs-browser">https://github.com/aragonxpd154/regente</url>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>Chassi do NetVX</caption>
+      <image>https://raw.githubusercontent.com/aragonxpd154/regente/main/assets/tela-chassi.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Cross-conexões por arrastar e soltar</caption>
+      <image>https://raw.githubusercontent.com/aragonxpd154/regente/main/assets/tela-conexoes.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Backup .vr comparado com o equipamento</caption>
+      <image>https://raw.githubusercontent.com/aragonxpd154/regente/main/assets/tela-backup.png</image>
+    </screenshot>
+  </screenshots>
+
+  <content_rating type="oars-1.1"/>
+
+  <releases>
+    <release version="1.0.0" date="2026-11-13">
+      <description>
+        <p xml:lang="pt-BR">Primeira versão pública com o nome Regente: backups .vr, comparação e restauração, pacote .deb.</p>
+        <p>First public release as Regente: .vr backups, compare and restore, .deb package.</p>
+      </description>
+    </release>
+  </releases>
+</component>

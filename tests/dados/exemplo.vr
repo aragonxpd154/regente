@@ -1,0 +1,18 @@
+
+## device -- #1 TESTE ##
+## Date and Time:  Thursday, July 03, 2025,  11:14:09
+## Firmware Version: 8.4.5
+## Configuration:
+
+sys/gen/Tag=#1 TESTE
+sys/gen/DstAction=begin
+slot.12/enc.1/vid/Aspect=16x9
+slot.12/enc.1/vid/BitRate=10.0000
+slot.12/enc.1/vid/State=enable
+slot.12/ip/Vc=initialize
+slot.12/enc.1/vid/Inexistente=42
+
+## Alarms and Status:
+
+sys/gen/Version=8.4.5
+slot.12/gen/Type=enc-s11

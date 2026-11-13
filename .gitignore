@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+dist/
+build/
+.venv/
+.idea/
+.vscode/
+
+# arquivos dos fabricantes e backups reais nunca vão para o repositório
+*.vr
+!tests/dados/*.vr
+vr.mib
+aastra.mib
+Trap.ini
+NetVx_Firmware*.zip
+extras/em-wine/wsnmp32/*.dll
+extras/em-wine/wsnmp32/*.exe

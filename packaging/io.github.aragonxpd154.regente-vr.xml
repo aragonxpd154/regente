@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Backups .vr do Vidiem EM: duplo clique abre no Regente -->
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-vidiem-backup">
+    <comment>Backup de configuração NetVX (Vidiem EM)</comment>
+    <comment xml:lang="pt_BR">Backup de configuração NetVX (Vidiem EM)</comment>
+    <sub-class-of type="text/plain"/>
+    <glob pattern="*.vr"/>
+    <magic priority="60">
+      <match type="string" offset="0:4" value="## device --"/>
+    </magic>
+    <icon name="io.github.aragonxpd154.regente"/>
+  </mime-type>
+</mime-info>

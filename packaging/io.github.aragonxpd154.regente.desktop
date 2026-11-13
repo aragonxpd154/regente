@@ -1,0 +1,18 @@
+[Desktop Entry]
+Type=Application
+Name=Regente
+GenericName=Gerência de NetVX
+Comment=Gerencia NetVX e FlexiCoder: chassi, cross-conexões, alarmes e backups .vr
+Exec=regente %F
+Icon=io.github.aragonxpd154.regente
+Terminal=false
+StartupNotify=true
+Categories=Network;System;Monitor;
+Keywords=netvx;flexicoder;vidiem;harris;snmp;encoder;cross-connect;trap;backup;vr;
+MimeType=application/x-vidiem-backup;
+SingleMainWindow=true
+Actions=abrir-backup;
+
+[Desktop Action abrir-backup]
+Name=Abrir backup .vr…
+Exec=regente --abrir-backup

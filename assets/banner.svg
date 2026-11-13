@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <radialGradient id="glow" cx="0.72" cy="0.38" r="0.6">
+      <stop offset="0" stop-color="#312E81" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#070918" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pontos" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E2250"/>
+    </pattern>
+    <filter id="borra" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="20"/></filter>
+  </defs>
+  <rect width="1280" height="640" fill="#070918"/>
+  <rect width="1280" height="640" fill="url(#glow)"/>
+  <rect width="1280" height="640" fill="url(#pontos)" opacity="0.7"/>
+  <rect x="118" y="196" width="284" height="290" rx="70" fill="#000" opacity="0.5" filter="url(#borra)"/>
+  <g transform="translate(110 170) scale(0.586)">
+  <title>Regente</title>
+  <defs>
+    <linearGradient id="Lfundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14183A"/>
+      <stop offset="1" stop-color="#090B1F"/>
+    </linearGradient>
+    <linearGradient id="Lfio" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A5B4FC"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="Lfio2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C4B5FD"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="Lbatuta" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#FDE68A"/>
+    </linearGradient>
+    <radialGradient id="Lbrilho" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FBBF24" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#FBBF24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="116" fill="url(#Lfundo)"/>
+
+  <!-- trilhos do chassi -->
+  <g stroke="#262B57" stroke-width="2">
+    <line x1="96" y1="150" x2="416" y2="150"/>
+    <line x1="96" y1="256" x2="416" y2="256"/>
+    <line x1="96" y1="362" x2="416" y2="362"/>
+  </g>
+
+  <!-- cross-conexoes: cada origem regida para um destino -->
+  <g fill="none" stroke-linecap="round" stroke-width="16">
+    <path d="M128 150 C 250 150, 262 362, 384 362" stroke="url(#Lfio2)"/>
+    <path d="M128 256 C 250 256, 262 150, 384 150" stroke="url(#Lfio)"/>
+    <path d="M128 362 C 250 362, 262 256, 384 256" stroke="url(#Lfio)" opacity="0.75"/>
+  </g>
+
+  <!-- origens e destinos -->
+  <g fill="#0B0E26" stroke-width="12">
+    <circle cx="128" cy="150" r="26" stroke="#C4B5FD"/>
+    <circle cx="128" cy="256" r="26" stroke="#A5B4FC"/>
+    <circle cx="128" cy="362" r="26" stroke="#A5B4FC"/>
+    <circle cx="384" cy="150" r="26" stroke="#818CF8"/>
+    <circle cx="384" cy="256" r="26" stroke="#818CF8"/>
+    <circle cx="384" cy="362" r="26" stroke="#8B5CF6"/>
+  </g>
+
+  <!-- batuta do regente -->
+  <circle cx="322" cy="70" r="58" fill="url(#Lbrilho)"/>
+  <line x1="190" y1="430" x2="322" y2="70" stroke="url(#Lbatuta)" stroke-width="12" stroke-linecap="round"/>
+  <ellipse cx="186" cy="438" rx="20" ry="30" transform="rotate(20 186 438)" fill="#F59E0B"/>
+  <circle cx="322" cy="70" r="13" fill="#FEF3C7"/>
+  </g>
+  <text x="472" y="282" font-family="Inter Display" font-weight="700" font-size="150" fill="#EEF0FF" letter-spacing="-5">regente<tspan fill="#FBBF24">.</tspan></text>
+  <text font-family="Inter" font-size="30" fill="#A9AFD6">
+    <tspan x="476" y="350">Gerência de NetVX e FlexiCoder no Linux:</tspan>
+    <tspan x="476" y="392">chassi, cross-conexões, alarmes e backups .vr.</tspan>
+  </text>
+  <rect x="476" y="430" width="180" height="58" rx="10" fill="#0E1233" stroke="#2B3170"/>
+  <text x="498" y="468" font-family="DejaVu Sans Mono" font-size="25" fill="#6B72A8">$ <tspan fill="#A5B4FC">regente</tspan></text>
+  <text x="682" y="468" font-family="Inter" font-size="22" fill="#6B72A8">GTK4 · libadwaita · Zorin OS</text>
+</svg>

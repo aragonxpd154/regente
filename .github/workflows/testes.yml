@@ -1,0 +1,28 @@
+name: testes
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Testes (sem interface e sem a MIB do fabricante)
+        run: python3 -m unittest discover -s tests -v
+      - name: Erros de sintaxe e nomes indefinidos
+        run: |
+          python3 -m pip install --quiet pyflakes
+          python3 -m pyflakes regente tests
+      - name: Interface carrega (GTK4 + libadwaita)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq python3-gi gir1.2-gtk-4.0 gir1.2-adw-1 >/dev/null
+          /usr/bin/python3 -c "import sys; sys.path.insert(0, '.'); import regente.app; print('ok')"
+      - name: Pacote .deb
+        run: packaging/build-deb.sh

@@ -1,0 +1,146 @@
+-- MIB sintética para os testes do Regente.
+-- Imita a organização da MIB do NetVX (grupos cfg/stat, tabelas por slot)
+-- com meia dúzia de objetos. Não contém nada da MIB original.
+
+REGENTE-TESTE-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    enterprises, OBJECT-TYPE, Integer32, Unsigned32, IpAddress, MODULE-IDENTITY
+        FROM SNMPv2-SMI
+    DisplayString, TEXTUAL-CONVENTION
+        FROM SNMPv2-TC;
+
+regenteTeste MODULE-IDENTITY
+    LAST-UPDATED "202611130000Z"
+    ORGANIZATION "Regente"
+    CONTACT-INFO "https://github.com/aragonxpd154/regente"
+    DESCRIPTION  "MIB de teste"
+    ::= { enterprises 99999 }
+
+TesteEnable ::= TEXTUAL-CONVENTION
+    STATUS current
+    DESCRIPTION "liga/desliga"
+    SYNTAX INTEGER { disable(0), enable(1) }
+
+cfg   OBJECT IDENTIFIER ::= { regenteTeste 1 }
+stat  OBJECT IDENTIFIER ::= { regenteTeste 2 }
+
+cfgSysGen OBJECT IDENTIFIER ::= { cfg 1 }
+
+cfgSysGenTag OBJECT-TYPE
+    SYNTAX      DisplayString (SIZE (0..31))
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Nome do chassi"
+    ::= { cfgSysGen 1 }
+
+cfgSysGenDstAction OBJECT-TYPE
+    SYNTAX      INTEGER { off(0), begin(1), end(2) }
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Horario de verao"
+    ::= { cfgSysGen 2 }
+
+cfgSlotEncVidTable OBJECT-TYPE
+    SYNTAX      SEQUENCE OF CfgSlotEncVidEntry
+    MAX-ACCESS  not-accessible
+    STATUS      current
+    DESCRIPTION "Video dos encoders"
+    ::= { cfg 2 }
+
+cfgSlotEncVidEntry OBJECT-TYPE
+    SYNTAX      CfgSlotEncVidEntry
+    MAX-ACCESS  not-accessible
+    STATUS      current
+    DESCRIPTION "Uma linha por encoder"
+    INDEX       { cfgSlotEncVidSlot, cfgSlotEncVidEnc }
+    ::= { cfgSlotEncVidTable 1 }
+
+CfgSlotEncVidEntry ::= SEQUENCE {
+    cfgSlotEncVidSlot     Integer32,
+    cfgSlotEncVidEnc      Integer32,
+    cfgSlotEncVidAspect   INTEGER,
+    cfgSlotEncVidBitRate  Unsigned32,
+    cfgSlotEncVidState    TesteEnable
+}
+
+cfgSlotEncVidSlot OBJECT-TYPE
+    SYNTAX      Integer32 (1..17)
+    MAX-ACCESS  not-accessible
+    STATUS      current
+    DESCRIPTION "slot"
+    ::= { cfgSlotEncVidEntry 1 }
+
+cfgSlotEncVidEnc OBJECT-TYPE
+    SYNTAX      Integer32 (1..4)
+    MAX-ACCESS  not-accessible
+    STATUS      current
+    DESCRIPTION "encoder"
+    ::= { cfgSlotEncVidEntry 2 }
+
+cfgSlotEncVidAspect OBJECT-TYPE
+    SYNTAX      INTEGER { aspect-4x3(0), aspect-16x9(1) }
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "aspecto"
+    ::= { cfgSlotEncVidEntry 3 }
+
+cfgSlotEncVidBitRate OBJECT-TYPE
+    SYNTAX      Unsigned32
+    UNITS       "bps"
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "taxa"
+    ::= { cfgSlotEncVidEntry 4 }
+
+cfgSlotEncVidState OBJECT-TYPE
+    SYNTAX      TesteEnable
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "estado"
+    ::= { cfgSlotEncVidEntry 5 }
+
+statSysGen OBJECT IDENTIFIER ::= { stat 1 }
+
+statSysGenVersion OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "versao"
+    ::= { statSysGen 1 }
+
+statSlotGenTable OBJECT-TYPE
+    SYNTAX      SEQUENCE OF StatSlotGenEntry
+    MAX-ACCESS  not-accessible
+    STATUS      current
+    DESCRIPTION "slots"
+    ::= { stat 2 }
+
+statSlotGenEntry OBJECT-TYPE
+    SYNTAX      StatSlotGenEntry
+    MAX-ACCESS  not-accessible
+    STATUS      current
+    DESCRIPTION "slot"
+    INDEX       { statSlotGenSlot }
+    ::= { statSlotGenTable 1 }
+
+StatSlotGenEntry ::= SEQUENCE {
+    statSlotGenSlot  Integer32,
+    statSlotGenType  INTEGER
+}
+
+statSlotGenSlot OBJECT-TYPE
+    SYNTAX      Integer32 (1..17)
+    MAX-ACCESS  not-accessible
+    STATUS      current
+    DESCRIPTION "slot"
+    ::= { statSlotGenEntry 1 }
+
+statSlotGenType OBJECT-TYPE
+    SYNTAX      INTEGER { none(0), enc-s11(4), dec-s11(3) }
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "tipo"
+    ::= { statSlotGenEntry 2 }
+
+END

@@ -1,0 +1,15 @@
+NetVX, FlexiCoder, VideoRunner e Vidiem são marcas de seus respectivos donos
+(Harris Corporation / Imagine Communications). O Regente é um projeto
+independente, sem vínculo com esses fabricantes.
+
+Este repositório NÃO contém a MIB do NetVX (vr.mib, aastra.mib), o catálogo
+de traps do Vidiem EM (Trap.ini e páginas de ajuda), manuais, ícones nem
+qualquer outro arquivo dos fabricantes. Quem tem o equipamento importa esses
+arquivos no próprio computador (menu "Importar MIB do NetVX…" ou
+"regente importar-mib"). Eles ficam em ~/.local/share/regente.
+
+regente/vr_templates.json guarda apenas a forma das chaves dos backups .vr
+(caminho de cada parâmetro e como o valor é escrito), aprendida de um backup,
+sem nenhum valor de configuração.
+
+tests/dados/teste.mib é uma MIB sintética escrita para os testes.

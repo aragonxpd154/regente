@@ -1,0 +1,55 @@
+; Ordinais iguais aos do wsnmp32.dll da Microsoft (o Vidiem importa por ordinal).
+; 106 = SnmpGetRetry e 107 = SnmpSetRetry (o .spec do Wine tem esses dois trocados).
+LIBRARY wsnmp32.dll
+EXPORTS
+    SnmpGetTranslateMode    = SnmpGetTranslateMode@4     @100
+    SnmpSetTranslateMode    = SnmpSetTranslateMode@4     @101
+    SnmpGetRetransmitMode   = SnmpGetRetransmitMode@4    @102
+    SnmpSetRetransmitMode   = SnmpSetRetransmitMode@4    @103
+    SnmpGetTimeout          = SnmpGetTimeout@12          @104
+    SnmpSetTimeout          = SnmpSetTimeout@8           @105
+    SnmpGetRetry            = SnmpGetRetry@12            @106
+    SnmpSetRetry            = SnmpSetRetry@8             @107
+    SnmpConveyAgentAddress  = SnmpConveyAgentAddress@4   @108
+    SnmpSetAgentAddress     = SnmpSetAgentAddress@4      @109
+    SnmpGetVendorInfo       = SnmpGetVendorInfo@4        @120
+    SnmpStartup             = SnmpStartup@20             @200
+    SnmpCleanup             = SnmpCleanup@0              @201
+    SnmpOpen                = SnmpOpen@8                 @202
+    SnmpClose               = SnmpClose@4                @203
+    SnmpSendMsg             = SnmpSendMsg@20             @204
+    SnmpRecvMsg             = SnmpRecvMsg@20             @205
+    SnmpRegister            = SnmpRegister@24            @206
+    SnmpCreateSession       = SnmpCreateSession@16       @220
+    SnmpListen              = SnmpListen@8               @221
+    SnmpCancelMsg           = SnmpCancelMsg@8            @222
+    SnmpStartupEx           = SnmpStartupEx@20           @223
+    SnmpCleanupEx           = SnmpCleanupEx@0            @224
+    SnmpListenEx            = SnmpListenEx@12            @225
+    SnmpStrToEntity         = SnmpStrToEntity@8          @300
+    SnmpEntityToStr         = SnmpEntityToStr@12         @301
+    SnmpFreeEntity          = SnmpFreeEntity@4           @302
+    SnmpSetPort             = SnmpSetPort@8              @320
+    SnmpStrToContext        = SnmpStrToContext@8         @400
+    SnmpContextToStr        = SnmpContextToStr@8         @401
+    SnmpFreeContext         = SnmpFreeContext@4          @402
+    SnmpCreatePdu           = SnmpCreatePdu@24           @500
+    SnmpGetPduData          = SnmpGetPduData@24          @501
+    SnmpSetPduData          = SnmpSetPduData@24          @502
+    SnmpDuplicatePdu        = SnmpDuplicatePdu@8         @503
+    SnmpFreePdu             = SnmpFreePdu@4              @504
+    SnmpCreateVbl           = SnmpCreateVbl@12           @600
+    SnmpDuplicateVbl        = SnmpDuplicateVbl@8         @601
+    SnmpFreeVbl             = SnmpFreeVbl@4              @602
+    SnmpCountVbl            = SnmpCountVbl@4             @603
+    SnmpGetVb               = SnmpGetVb@16               @604
+    SnmpSetVb               = SnmpSetVb@16               @605
+    SnmpDeleteVb            = SnmpDeleteVb@8             @606
+    SnmpFreeDescriptor      = SnmpFreeDescriptor@8       @900
+    SnmpEncodeMsg           = SnmpEncodeMsg@24           @901
+    SnmpDecodeMsg           = SnmpDecodeMsg@24           @902
+    SnmpStrToOid            = SnmpStrToOid@8             @903
+    SnmpOidToStr            = SnmpOidToStr@12            @904
+    SnmpOidCopy             = SnmpOidCopy@8              @905
+    SnmpOidCompare          = SnmpOidCompare@16          @906
+    SnmpGetLastError        = SnmpGetLastError@4         @999

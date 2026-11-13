@@ -1,0 +1,2207 @@
+{
+"ordem": [
+"cfg:statSysGenChassis",
+"cfg:cfgSysAlmAudDegDelay",
+"cfg:cfgSysAlmAudDegSev",
+"cfg:cfgSysAlmAudFltDelay",
+"cfg:cfgSysAlmAudFltSev",
+"cfg:cfgSysAlmDecDegSev",
+"cfg:cfgSysAlmModDegDelay",
+"cfg:cfgSysAlmModDegSev",
+"cfg:cfgSysAlmModFltDelay",
+"cfg:cfgSysAlmModFltSev",
+"cfg:cfgSysAlmNetDegDelay",
+"cfg:cfgSysAlmNetDegSev",
+"cfg:cfgSysAlmNetFltDelay",
+"cfg:cfgSysAlmNetFltSev",
+"cfg:cfgSysAlmSrvDegSev",
+"cfg:cfgSysAlmSrvFltSev",
+"cfg:cfgSysAlmSysDegSev",
+"cfg:cfgSysAlmSysFltSev",
+"cfg:cfgSysAlmVancDegDelay",
+"cfg:cfgSysAlmVancDegSev",
+"cfg:cfgSysAlmVbiDegDelay",
+"cfg:cfgSysAlmVbiDegSev",
+"cfg:cfgSysAlmVcDegDelay",
+"cfg:cfgSysAlmVcDegSev",
+"cfg:cfgSysAlmVcFltDelay",
+"cfg:cfgSysAlmVcFltSev",
+"cfg:cfgSysAlmVidDegDelay",
+"cfg:cfgSysAlmVidDegSev",
+"cfg:cfgSysAlmVidFltDelay",
+"cfg:cfgSysAlmVidFltSev",
+"cfg:cfgSysCtlCcsp",
+"cfg:cfgSysCtlFpd",
+"cfg:cfgSysCtlFtp",
+"cfg:cfgSysCtlHttp",
+"cfg:cfgSysCtlNtpAddr",
+"cfg:cfgSysCtlRip",
+"cfg:cfgSysCtlSnmp",
+"cfg:cfgSysCtlTelnet",
+"cfg:cfgSysGenCfgTag",
+"cfg:cfgSysGenDstAction",
+"cfg:cfgSysGenDstDate",
+"cfg:cfgSysGenDstTime",
+"cfg:cfgSysGenGpsUtcOffset",
+"cfg:cfgSysGenProtAddr",
+"cfg:cfgSysGenProtMcastAddr",
+"cfg:cfgSysGenProtMcastTtl",
+"cfg:cfgSysGenPwr",
+"cfg:cfgSysGenRefSource",
+"cfg:cfgSysGenTag",
+"cfg:cfgSysGenXcResMax",
+"cfg:cfgSysGenXcResMin",
+"cfg:cfgSysIpEthDhcp",
+"cfg:cfgSysIpEthIpAddr",
+"cfg:cfgSysIpEthIpGate",
+"cfg:cfgSysIpEthIpMask",
+"cfg:cfgSysIpEthRipState",
+"cfg:cfgSysCaScgCryptoPeriod",
+"cfg:cfgSysCaScgRowState",
+"cfg:cfgSysCaScgTag",
+"cfg:cfgSysCaScgTsid",
+"cfg:cfgSysCaSystemCasId",
+"cfg:cfgSysCaSystemRowState",
+"cfg:cfgSysCaSystemTag",
+"cfg:cfgSysCaSystemVendor",
+"cfg:cfgSysGpiCfg",
+"cfg:cfgSysGpiFunction",
+"cfg:cfgSysGpoFunction",
+"cfg:cfgSysGpoSrvXc",
+"cfg:cfgSysIpLisIpAddr",
+"cfg:cfgSysIpLisIpMask",
+"cfg:cfgSysIpLisNetworkType",
+"cfg:cfgSysIpLisRipState",
+"cfg:cfgSysIpLisTag",
+"cfg:cfgSysSerBaud",
+"cfg:cfgSysSerFunction",
+"cfg:cfgSysSerTxIpAddr",
+"cfg:cfgSysSerTxPort",
+"cfg:cfgSysTrapIpAddr",
+"cfg:cfgSysTrapMinSev",
+"cfg:cfgSysTrapTag",
+"cfg:cfgSysXcDChan",
+"cfg:cfgSysXcDSlot",
+"cfg:cfgSysXcRole",
+"cfg:cfgSysXcRowState",
+"cfg:cfgSysXcSChan",
+"cfg:cfgSysXcSSlot",
+"cfg:cfgSysXcTag",
+"cfg:cfgSlotGenAtmVcResMax",
+"cfg:cfgSlotGenAtmVcResMin",
+"cfg:cfgSlotGenCfgTag",
+"cfg:cfgSlotGenFailSlot",
+"cfg:cfgSlotGenIpVcResMax",
+"cfg:cfgSlotGenIpVcResMin",
+"cfg:cfgSlotGenModel",
+"cfg:cfgSlotGenMuxDxVcResMax",
+"cfg:cfgSlotGenMuxDxVcResMin",
+"cfg:cfgSlotGenMuxMxVcResMax",
+"cfg:cfgSlotGenMuxMxVcResMin",
+"cfg:cfgSlotGenProtMode",
+"cfg:cfgSlotGenRtrSerPort",
+"cfg:cfgSlotGenScrVcResMax",
+"cfg:cfgSlotGenScrVcResMin",
+"cfg:cfgSlotGenState",
+"cfg:cfgSlotGenType",
+"cfg:cfgSlotCtlAssocMode",
+"cfg:cfgSlotCtlAssocSlot",
+"cfg:cfgSlotCtlFunction",
+"cfg:cfgSlotDecAudDelay",
+"cfg:cfgSlotDecAudOutLvl",
+"cfg:cfgSlotDecAudPassThrough",
+"cfg:cfgSlotDecAudChannel",
+"cfg:cfgSlotDecAudRtrIn",
+"cfg:cfgSlotDecAudRtrLvl",
+"cfg:cfgSlotDecAudRtrOut",
+"cfg:cfgSlotDecAudSource",
+"cfg:cfgSlotDecAudMax",
+"cfg:cfgSlotDecPgmBissId",
+"cfg:cfgSlotDecPgmBissEsw",
+"cfg:cfgSlotDecPgmBissSw",
+"cfg:cfgSlotDecPgmDecDeg",
+"cfg:cfgSlotDecPgmReference",
+"cfg:cfgSlotDecPgmProgNum",
+"cfg:cfgSlotDecPgmTag",
+"cfg:cfgSlotDecVbiLinFldMax",
+"cfg:cfgSlotDecVbiLinLinMax",
+"cfg:cfgSlotDecVbiLinLinMin",
+"cfg:cfgSlotDecVbiVbiDeg",
+"cfg:cfgSlotDecVbiVideoIndex",
+"cfg:cfgSlotDecVidAspect",
+"cfg:cfgSlotDecVidNoInput",
+"cfg:cfgSlotDecVidOffset",
+"cfg:cfgSlotDecVidOsd",
+"cfg:cfgSlotDecVidOsdName",
+"cfg:cfgSlotDecVidOsdPattern",
+"cfg:cfgSlotDecVidOsdStat",
+"cfg:cfgSlotDecVidOsdText",
+"cfg:cfgSlotDecVidRtrIn",
+"cfg:cfgSlotDecVidRtrLvl",
+"cfg:cfgSlotDecVidRtrOut",
+"cfg:cfgSlotDecVidStandard",
+"cfg:cfgSlotEncAudAdvAacSbrSignaling",
+"cfg:cfgSlotEncAudAdvAacPsSignaling",
+"cfg:cfgSlotEncAudAdvAacTransport",
+"cfg:cfgSlotEncAudAdvAacVersion",
+"cfg:cfgSlotEncAudAdvAudProdIe",
+"cfg:cfgSlotEncAudAdvCopyright",
+"cfg:cfgSlotEncAudAdvDeemph",
+"cfg:cfgSlotEncAudAdvDialNorm",
+"cfg:cfgSlotEncAudAdvLangCode",
+"cfg:cfgSlotEncAudAdvLangCode2",
+"cfg:cfgSlotEncAudAdvMixLvl",
+"cfg:cfgSlotEncAudAdvOriginal",
+"cfg:cfgSlotEncAudAdvRoomType",
+"cfg:cfgSlotEncAudAdvService",
+"cfg:cfgSlotEncAudAudDeg",
+"cfg:cfgSlotEncAudAudFlt",
+"cfg:cfgSlotEncAudDelay",
+"cfg:cfgSlotEncAudEmbedGroup",
+"cfg:cfgSlotEncAudEmbedChan",
+"cfg:cfgSlotEncAudGain",
+"cfg:cfgSlotEncAudInLvl",
+"cfg:cfgSlotEncAudInput",
+"cfg:cfgSlotEncAudMode",
+"cfg:cfgSlotEncAudChannel",
+"cfg:cfgSlotEncAudRtrIn",
+"cfg:cfgSlotEncAudRtrLvl",
+"cfg:cfgSlotEncAudRtrOut",
+"cfg:cfgSlotEncAudStandard",
+"cfg:cfgSlotEncAudState",
+"cfg:cfgSlotEncPgmBissSw",
+"cfg:cfgSlotEncPgmCcSource",
+"cfg:cfgSlotEncPgmCcTran",
+"cfg:cfgSlotEncPgmCountry",
+"cfg:cfgSlotEncPgmDataRate",
+"cfg:cfgSlotEncPgmDataSource",
+"cfg:cfgSlotEncPgmEncryptMode",
+"cfg:cfgSlotEncPgmEventSched",
+"cfg:cfgSlotEncPgmName",
+"cfg:cfgSlotEncPgmNetworkId",
+"cfg:cfgSlotEncPgmNoInput",
+"cfg:cfgSlotEncPgmPcrLoc",
+"cfg:cfgSlotEncPgmPip",
+"cfg:cfgSlotEncPgmSiMode",
+"cfg:cfgSlotEncPgmSpliceEvent",
+"cfg:cfgSlotEncPgmSpliceGpiMode",
+"cfg:cfgSlotEncPgmSplicePreroll",
+"cfg:cfgSlotEncPgmSpliceTrigger",
+"cfg:cfgSlotEncPgmTag",
+"cfg:cfgSlotEncPgmTsRate",
+"cfg:cfgSlotEncVancSrvMax",
+"cfg:cfgSlotEncVbiLinFldMax",
+"cfg:cfgSlotEncVbiLinLinMax",
+"cfg:cfgSlotEncVbiLinLinMin",
+"cfg:cfgSlotEncVbiTtxDescMax",
+"cfg:cfgSlotEncVancDidFilter",
+"cfg:cfgSlotEncVancKlvRate",
+"cfg:cfgSlotEncVancOp47Lines",
+"cfg:cfgSlotEncVancRate",
+"cfg:cfgSlotEncVancVancDeg",
+"cfg:cfgSlotEncVbiTtx",
+"cfg:cfgSlotEncVbiVbiDeg",
+"cfg:cfgSlotEncVidAfdDefault",
+"cfg:cfgSlotEncVidAspect",
+"cfg:cfgSlotEncVidDynGop",
+"cfg:cfgSlotEncVidFilmDetect",
+"cfg:cfgSlotEncVidFrameRate",
+"cfg:cfgSlotEncVidGop",
+"cfg:cfgSlotEncVidGopSize",
+"cfg:cfgSlotEncVidInput",
+"cfg:cfgSlotEncVidMinQuant",
+"cfg:cfgSlotEncVidOffset",
+"cfg:cfgSlotEncVidPreProc",
+"cfg:cfgSlotEncVidProgRefresh",
+"cfg:cfgSlotEncVidRes",
+"cfg:cfgSlotEncVidRtrIn",
+"cfg:cfgSlotEncVidRtrLvl",
+"cfg:cfgSlotEncVidRtrOut",
+"cfg:cfgSlotEncVidState",
+"cfg:cfgSlotEncVidVBRSelect",
+"cfg:cfgSlotEncVidVidDeg",
+"cfg:cfgSlotEncVidVidFlt",
+"cfg:cfgSlotEncVancSrvDid",
+"cfg:cfgSlotEncVancSrvSDid",
+"cfg:cfgSlotEncVbiTtxDescLangCode",
+"cfg:cfgSlotEncVbiTtxDescMagazineNum",
+"cfg:cfgSlotEncVbiTtxDescPageNum",
+"cfg:cfgSlotEncVbiTtxDescType",
+"cfg:cfgSlotEncVbiLinFunction",
+"cfg:cfgSlotEncVbiLinTestPattern",
+"cfg:cfgSlotIpDhcpIpAddr",
+"cfg:cfgSlotIpDhcpIpMask",
+"cfg:cfgSlotIpDhcpTag",
+"cfg:cfgSlotIpIfcDhcp",
+"cfg:cfgSlotIpIfcIpAddr",
+"cfg:cfgSlotIpIfcIpMask",
+"cfg:cfgSlotIpIfcVidGate",
+"cfg:cfgSlotIpIfcLink",
+"cfg:cfgSlotIpIfcMode",
+"cfg:cfgSlotIpIfcMpegTtl",
+"cfg:cfgSlotIpIfcNetDeg",
+"cfg:cfgSlotIpIfcNetFlt",
+"cfg:cfgSlotIpIfcProtNetFlt",
+"cfg:cfgSlotIpIfcRipState",
+"cfg:cfgSlotIpIfcTag",
+"cfg:cfgSlotIpIfcTxArpTim",
+"cfg:cfgSlotIpRteDestAddr",
+"cfg:cfgSlotIpRteDestMask",
+"cfg:cfgSlotIpRteHopAddr",
+"cfg:cfgSlotIpRteRowState",
+"cfg:cfgSlotIpRteTag",
+"cfg:cfgSlotIpMphsvcIpVc",
+"cfg:cfgSlotIpMphsvcMajChan",
+"cfg:cfgSlotIpMphsvcMinChan",
+"cfg:cfgSlotIpMphsvcDestIpAddr",
+"cfg:cfgSlotIpMphsvcDestPortLow",
+"cfg:cfgSlotIpMphsvcPortCount",
+"cfg:cfgSlotIpMphsvcSvcName",
+"cfg:cfgSlotIpMphsvcLangCode1",
+"cfg:cfgSlotIpMphsvcLangCode2",
+"cfg:cfgSlotIpVcEnsembleId",
+"cfg:cfgSlotIpVcFec",
+"cfg:cfgSlotIpVcFecOrder",
+"cfg:cfgSlotIpVcFecPeriod",
+"cfg:cfgSlotIpVcFunction",
+"cfg:cfgSlotIpVcIpAddr",
+"cfg:cfgSlotIpVcMcastSrc",
+"cfg:cfgSlotIpVcMpegProc",
+"cfg:cfgSlotIpVcPort",
+"cfg:cfgSlotIpVcRowState",
+"cfg:cfgSlotIpVcRxRate",
+"cfg:cfgSlotIpVcTag",
+"cfg:cfgSlotIpVcTsPerIp",
+"cfg:cfgSlotIpVcTxRate",
+"cfg:cfgSlotIpVcTxTos",
+"cfg:cfgSlotIpVcVcDeg",
+"cfg:cfgSlotIpVcVcFlt",
+"cfg:cfgSlotIpVcVlid",
+"cfg:cfgSlotIpVcAuxMcastSrc",
+"cfg:cfgSlotIpVcAuxVcIndex",
+"cfg:cfgSlotMuxDxIfcTag",
+"cfg:cfgSlotMuxDxIfcNetDeg",
+"cfg:cfgSlotMuxDxIfcNetFlt",
+"cfg:cfgSlotMuxDxIfcSiMode",
+"cfg:cfgSlotMuxMxIfcBasePid",
+"cfg:cfgSlotMuxMxIfcCarrierFreq",
+"cfg:cfgSlotMuxMxIfcCrslRate",
+"cfg:cfgSlotMuxMxIfcCrslStream",
+"cfg:cfgSlotMuxMxIfcDelivSysDesc",
+"cfg:cfgSlotMuxMxIfcEmmBasePid",
+"cfg:cfgSlotMuxMxIfcNetDeg",
+"cfg:cfgSlotMuxMxIfcNetworkId",
+"cfg:cfgSlotMuxMxIfcPidMap",
+"cfg:cfgSlotMuxMxIfcSiMode",
+"cfg:cfgSlotMuxMxIfcTag",
+"cfg:cfgSlotMuxMxIfcTsid",
+"cfg:cfgSlotMuxRxIfcMode",
+"cfg:cfgSlotMuxRxIfcNetDeg",
+"cfg:cfgSlotMuxRxIfcNetFlt",
+"cfg:cfgSlotMuxRxIfcPassThrough",
+"cfg:cfgSlotMuxRxIfcRtrIn",
+"cfg:cfgSlotMuxRxIfcRtrLvl",
+"cfg:cfgSlotMuxRxIfcRtrOut",
+"cfg:cfgSlotMuxRxIfcSiMode",
+"cfg:cfgSlotMuxRxIfcStandard",
+"cfg:cfgSlotMuxRxIfcTag",
+"cfg:cfgSlotMuxTxIfcBasePid",
+"cfg:cfgSlotMuxTxIfcCarrierFreq",
+"cfg:cfgSlotMuxTxIfcClock",
+"cfg:cfgSlotMuxTxIfcCrslRate",
+"cfg:cfgSlotMuxTxIfcCrslStream",
+"cfg:cfgSlotMuxTxIfcDelivSysDesc",
+"cfg:cfgSlotMuxTxIfcDtpInterval",
+"cfg:cfgSlotMuxTxIfcDtpNumTiers",
+"cfg:cfgSlotMuxTxIfcEmmBasePid",
+"cfg:cfgSlotMuxTxIfcInvertSync",
+"cfg:cfgSlotMuxTxIfcIsdbAreaCode",
+"cfg:cfgSlotMuxTxIfcIsdbCountry",
+"cfg:cfgSlotMuxTxIfcIsdbDstDate",
+"cfg:cfgSlotMuxTxIfcIsdbDstTime",
+"cfg:cfgSlotMuxTxIfcIsdbEab",
+"cfg:cfgSlotMuxTxIfcIsdbEabSignalLevel",
+"cfg:cfgSlotMuxTxIfcIsdbGuardInterval",
+"cfg:cfgSlotMuxTxIfcIsdbHierAInnerCode",
+"cfg:cfgSlotMuxTxIfcIsdbHierAInterleave",
+"cfg:cfgSlotMuxTxIfcIsdbHierAMod",
+"cfg:cfgSlotMuxTxIfcIsdbHierASegments",
+"cfg:cfgSlotMuxTxIfcIsdbHierATran",
+"cfg:cfgSlotMuxTxIfcIsdbHierBInnerCode",
+"cfg:cfgSlotMuxTxIfcIsdbHierBInterleave",
+"cfg:cfgSlotMuxTxIfcIsdbHierBMod",
+"cfg:cfgSlotMuxTxIfcIsdbHierBSegments",
+"cfg:cfgSlotMuxTxIfcIsdbHierBTran",
+"cfg:cfgSlotMuxTxIfcIsdbHierCInnerCode",
+"cfg:cfgSlotMuxTxIfcIsdbHierCInterleave",
+"cfg:cfgSlotMuxTxIfcIsdbHierCMod",
+"cfg:cfgSlotMuxTxIfcIsdbHierCSegments",
+"cfg:cfgSlotMuxTxIfcIsdbHierCTran",
+"cfg:cfgSlotMuxTxIfcIsdbLocalTimeOffset",
+"cfg:cfgSlotMuxTxIfcIsdbMode",
+"cfg:cfgSlotMuxTxIfcIsdbNextTimeOffset",
+"cfg:cfgSlotMuxTxIfcIsdbPartialRx",
+"cfg:cfgSlotMuxTxIfcIsdbRegion",
+"cfg:cfgSlotMuxTxIfcIsdbRemoteControl",
+"cfg:cfgSlotMuxTxIfcLoop",
+"cfg:cfgSlotMuxTxIfcMode",
+"cfg:cfgSlotMuxTxIfcNetDeg",
+"cfg:cfgSlotMuxTxIfcNetFlt",
+"cfg:cfgSlotMuxTxIfcNetworkId",
+"cfg:cfgSlotMuxTxIfcPassThrough",
+"cfg:cfgSlotMuxTxIfcPidMap",
+"cfg:cfgSlotMuxTxIfcRate",
+"cfg:cfgSlotMuxTxIfcRtrIn",
+"cfg:cfgSlotMuxTxIfcRtrLvl",
+"cfg:cfgSlotMuxTxIfcRtrOut",
+"cfg:cfgSlotMuxTxIfcSiMode",
+"cfg:cfgSlotMuxTxIfcStandard",
+"cfg:cfgSlotMuxTxIfcTag",
+"cfg:cfgSlotMuxTxIfcTsid",
+"cfg:cfgSlotMuxDxVcAudFilter",
+"cfg:cfgSlotMuxDxVcDataFilter",
+"cfg:cfgSlotMuxDxVcDropCa",
+"cfg:cfgSlotMuxDxVcFunction",
+"cfg:cfgSlotMuxDxVcPid",
+"cfg:cfgSlotMuxDxVcIfc",
+"cfg:cfgSlotMuxDxVcProgNum",
+"cfg:cfgSlotMuxDxVcRate",
+"cfg:cfgSlotMuxDxVcRowState",
+"cfg:cfgSlotMuxDxVcTag",
+"cfg:cfgSlotMuxDxVcVcDeg",
+"cfg:cfgSlotMuxDxVcVcFlt",
+"cfg:cfgSlotMuxMxVcBissSw",
+"cfg:cfgSlotMuxMxVcDescriptors",
+"cfg:cfgSlotMuxMxVcDropCa",
+"cfg:cfgSlotMuxMxVcEncryptMode",
+"cfg:cfgSlotMuxMxVcFunction",
+"cfg:cfgSlotMuxMxVcPid",
+"cfg:cfgSlotMuxMxVcIfc",
+"cfg:cfgSlotMuxMxVcIsdbHierarchy",
+"cfg:cfgSlotMuxMxVcIsdbPartialVc",
+"cfg:cfgSlotMuxMxVcMajorChan",
+"cfg:cfgSlotMuxMxVcMinorChan",
+"cfg:cfgSlotMuxMxVcPgmAudPid",
+"cfg:cfgSlotMuxMxVcPgmDataPid",
+"cfg:cfgSlotMuxMxVcPgmEcmPid",
+"cfg:cfgSlotMuxMxVcPgmPcrPid",
+"cfg:cfgSlotMuxMxVcPgmPmtPid",
+"cfg:cfgSlotMuxMxVcPgmVidPid",
+"cfg:cfgSlotMuxMxVcProgNum",
+"cfg:cfgSlotMuxMxVcProtection",
+"cfg:cfgSlotMuxMxVcRate",
+"cfg:cfgSlotMuxMxVcRowState",
+"cfg:cfgSlotMuxMxVcScg",
+"cfg:cfgSlotMuxMxVcSmDistIpAddr",
+"cfg:cfgSlotMuxMxVcSmDistSlot",
+"cfg:cfgSlotMuxMxVcSmMaxRate",
+"cfg:cfgSlotMuxMxVcSmMinRate",
+"cfg:cfgSlotMuxMxVcSmPriority",
+"cfg:cfgSlotMuxMxVcStatmux",
+"cfg:cfgSlotMuxMxVcStreamType",
+"cfg:cfgSlotMuxMxVcTag",
+"cfg:cfgSlotMuxMxVcVcDeg",
+"cfg:cfgSlotMuxMxVcVcFlt",
+"cfg:cfgSlotMuxMxVcVisibleService",
+"cfg:cfgSlotMuxMxVcMphParadeId",
+"cfg:cfgSlotMuxMxVcMphEnsemble",
+"cfg:cfgSlotMuxMxVcMphNoG",
+"cfg:cfgSlotMuxMxVcMphScccA",
+"cfg:cfgSlotMuxMxVcMphScccB",
+"cfg:cfgSlotMuxMxVcMphScccC",
+"cfg:cfgSlotMuxMxVcMphScccD",
+"cfg:cfgSlotMuxMxVcMphBlockMode",
+"cfg:cfgSlotMuxMxVcMphCodeMode",
+"cfg:cfgSlotMuxMxVcMphRepCycle",
+"stat:statSysGenCfgSeq",
+"stat:statSysGenChassis",
+"stat:statSysGenChassisName",
+"stat:statSysGenDate",
+"stat:statSysGenFeatures",
+"stat:statSysGenFwBuild",
+"stat:statSysGenFwDate",
+"stat:statSysGenFwIdent",
+"stat:statSysGenFwTitle",
+"stat:statSysGenRefSource",
+"stat:statSysGenLedAlarm",
+"stat:statSysGenLedInput",
+"stat:statSysGenLedModule",
+"stat:statSysGenLedSystem",
+"stat:statSysGenMfgDate",
+"stat:statSysGenModel",
+"stat:statSysGenEval",
+"stat:statSysGenSerNum",
+"stat:cfgSysGenTag",
+"stat:statSysGenTime",
+"stat:statSysGenVersion",
+"stat:statSysMechFpdFlt",
+"stat:statSysMechFan1Flt",
+"stat:statSysMechFan2Flt",
+"stat:statSysMechPwrFlt",
+"stat:statSysMechPwr1Flt",
+"stat:statSysMechPwr1Pres",
+"stat:statSysMechPwr2Flt",
+"stat:statSysMechPwr2Pres",
+"stat:statSysMechTemp",
+"stat:statSysMechVolt1Flt",
+"stat:statSysMechVolt2Flt",
+"stat:statSysMechVolt3Flt",
+"stat:statSysMechVolt4Flt",
+"stat:statSysIpEthLink",
+"stat:statSysIpEthMacAddr",
+"stat:statSysGpiStatus",
+"stat:statSysGpoFault",
+"stat:statSysGpoStatus",
+"stat:statSysSerMode",
+"stat:statSysSerRxChars",
+"stat:statSysSerRxIpChars",
+"stat:statSysSerState",
+"stat:statSysSerTxChars",
+"stat:statSysSerTxIpChars",
+"stat:statSlotGenExtFailAddr",
+"stat:statSlotGenExtFailSlot",
+"stat:statSlotGenExtProtAddr",
+"stat:statSlotGenExtProtSlot",
+"stat:statSlotGenFailSlot",
+"stat:statSlotGenFault",
+"stat:statSlotGenFeatures",
+"stat:statSlotGenLed1",
+"stat:statSlotGenLed2",
+"stat:statSlotGenLed3",
+"stat:statSlotGenLed4",
+"stat:statSlotGenLed5",
+"stat:statSlotGenModel",
+"stat:statSlotGenProtAvail",
+"stat:statSlotGenSerNum",
+"stat:statSlotGenVersion",
+"stat:statSlotGenSoftwareFlt",
+"stat:statSlotGenStatus",
+"stat:statSlotGenType"
+],
+"mapa": {
+"cfg:statSysGenChassis": "sys/gen/Chassis",
+"cfg:cfgSysAlmAudDegDelay": "sys/alm/AudDegDelay",
+"cfg:cfgSysAlmAudDegSev": "sys/alm/AudDegSev",
+"cfg:cfgSysAlmAudFltDelay": "sys/alm/AudFltDelay",
+"cfg:cfgSysAlmAudFltSev": "sys/alm/AudFltSev",
+"cfg:cfgSysAlmDecDegSev": "sys/alm/DecDegSev",
+"cfg:cfgSysAlmModDegDelay": "sys/alm/ModDegDelay",
+"cfg:cfgSysAlmModDegSev": "sys/alm/ModDegSev",
+"cfg:cfgSysAlmModFltDelay": "sys/alm/ModFltDelay",
+"cfg:cfgSysAlmModFltSev": "sys/alm/ModFltSev",
+"cfg:cfgSysAlmNetDegDelay": "sys/alm/NetDegDelay",
+"cfg:cfgSysAlmNetDegSev": "sys/alm/NetDegSev",
+"cfg:cfgSysAlmNetFltDelay": "sys/alm/NetFltDelay",
+"cfg:cfgSysAlmNetFltSev": "sys/alm/NetFltSev",
+"cfg:cfgSysAlmSrvDegSev": "sys/alm/SrvDegSev",
+"cfg:cfgSysAlmSrvFltSev": "sys/alm/SrvFltSev",
+"cfg:cfgSysAlmSysDegSev": "sys/alm/SysDegSev",
+"cfg:cfgSysAlmSysFltSev": "sys/alm/SysFltSev",
+"cfg:cfgSysAlmVancDegDelay": "sys/alm/VancDegDelay",
+"cfg:cfgSysAlmVancDegSev": "sys/alm/VancDegSev",
+"cfg:cfgSysAlmVbiDegDelay": "sys/alm/VbiDegDelay",
+"cfg:cfgSysAlmVbiDegSev": "sys/alm/VbiDegSev",
+"cfg:cfgSysAlmVcDegDelay": "sys/alm/VcDegDelay",
+"cfg:cfgSysAlmVcDegSev": "sys/alm/VcDegSev",
+"cfg:cfgSysAlmVcFltDelay": "sys/alm/VcFltDelay",
+"cfg:cfgSysAlmVcFltSev": "sys/alm/VcFltSev",
+"cfg:cfgSysAlmVidDegDelay": "sys/alm/VidDegDelay",
+"cfg:cfgSysAlmVidDegSev": "sys/alm/VidDegSev",
+"cfg:cfgSysAlmVidFltDelay": "sys/alm/VidFltDelay",
+"cfg:cfgSysAlmVidFltSev": "sys/alm/VidFltSev",
+"cfg:cfgSysCtlCcsp": "sys/ctl/Ccsp",
+"cfg:cfgSysCtlFpd": "sys/ctl/Fpd",
+"cfg:cfgSysCtlFtp": "sys/ctl/Ftp",
+"cfg:cfgSysCtlHttp": "sys/ctl/Http",
+"cfg:cfgSysCtlNtpAddr": "sys/ctl/NtpAddr",
+"cfg:cfgSysCtlRip": "sys/ctl/Rip",
+"cfg:cfgSysCtlSnmp": "sys/ctl/Snmp",
+"cfg:cfgSysCtlTelnet": "sys/ctl/Telnet",
+"cfg:cfgSysGenCfgTag": "sys/gen/CfgTag",
+"cfg:cfgSysGenDstAction": "sys/gen/DstAction",
+"cfg:cfgSysGenDstDate": "sys/gen/DstDate",
+"cfg:cfgSysGenDstTime": "sys/gen/DstTime",
+"cfg:cfgSysGenGpsUtcOffset": "sys/gen/GpsUtcOffset",
+"cfg:cfgSysGenProtAddr": "sys/gen/ProtAddr",
+"cfg:cfgSysGenProtMcastAddr": "sys/gen/ProtMcastAddr",
+"cfg:cfgSysGenProtMcastTtl": "sys/gen/ProtMcastTtl",
+"cfg:cfgSysGenPwr": "sys/gen/Pwr",
+"cfg:cfgSysGenRefSource": "sys/gen/RefSource",
+"cfg:cfgSysGenTag": "sys/gen/Tag",
+"cfg:cfgSysGenXcResMax": "sys/gen/XcResMax",
+"cfg:cfgSysGenXcResMin": "sys/gen/XcResMin",
+"cfg:cfgSysIpEthDhcp": "sys/ip/eth/Dhcp",
+"cfg:cfgSysIpEthIpAddr": "sys/ip/eth/IpAddr",
+"cfg:cfgSysIpEthIpGate": "sys/ip/eth/IpGate",
+"cfg:cfgSysIpEthIpMask": "sys/ip/eth/IpMask",
+"cfg:cfgSysIpEthRipState": "sys/ip/eth/RipState",
+"cfg:cfgSysCaScgCryptoPeriod": "sys/ca/scg.{0}/CryptoPeriod",
+"cfg:cfgSysCaScgRowState": "sys/ca/scg.{0}/RowState",
+"cfg:cfgSysCaScgTag": "sys/ca/scg.{0}/Tag",
+"cfg:cfgSysCaScgTsid": "sys/ca/scg.{0}/Tsid",
+"cfg:cfgSysCaSystemCasId": "sys/ca/system.{0}/CasId",
+"cfg:cfgSysCaSystemRowState": "sys/ca/system.{0}/RowState",
+"cfg:cfgSysCaSystemTag": "sys/ca/system.{0}/Tag",
+"cfg:cfgSysCaSystemVendor": "sys/ca/system.{0}/Vendor",
+"cfg:cfgSysGpiCfg": "sys/gpi.{0}/Cfg",
+"cfg:cfgSysGpiFunction": "sys/gpi.{0}/Function",
+"cfg:cfgSysGpoFunction": "sys/gpo.{0}/Function",
+"cfg:cfgSysGpoSrvXc": "sys/gpo.{0}/SrvXc",
+"cfg:cfgSysIpLisIpAddr": "sys/ip/lis.{0}/IpAddr",
+"cfg:cfgSysIpLisIpMask": "sys/ip/lis.{0}/IpMask",
+"cfg:cfgSysIpLisNetworkType": "sys/ip/lis.{0}/NetworkType",
+"cfg:cfgSysIpLisRipState": "sys/ip/lis.{0}/RipState",
+"cfg:cfgSysIpLisTag": "sys/ip/lis.{0}/Tag",
+"cfg:cfgSysSerBaud": "sys/ser.{0}/Baud",
+"cfg:cfgSysSerFunction": "sys/ser.{0}/Function",
+"cfg:cfgSysSerTxIpAddr": "sys/ser.{0}/TxIpAddr",
+"cfg:cfgSysSerTxPort": "sys/ser.{0}/TxPort",
+"cfg:cfgSysTrapIpAddr": "sys/trap.{0}/IpAddr",
+"cfg:cfgSysTrapMinSev": "sys/trap.{0}/MinSev",
+"cfg:cfgSysTrapTag": "sys/trap.{0}/Tag",
+"cfg:cfgSysXcDChan": "sys/xc.{0}/DChan",
+"cfg:cfgSysXcDSlot": "sys/xc.{0}/DSlot",
+"cfg:cfgSysXcRole": "sys/xc.{0}/Role",
+"cfg:cfgSysXcRowState": "sys/xc.{0}/RowState",
+"cfg:cfgSysXcSChan": "sys/xc.{0}/SChan",
+"cfg:cfgSysXcSSlot": "sys/xc.{0}/SSlot",
+"cfg:cfgSysXcTag": "sys/xc.{0}/Tag",
+"cfg:cfgSlotGenAtmVcResMax": "slot.{0}/gen/AtmVcResMax",
+"cfg:cfgSlotGenAtmVcResMin": "slot.{0}/gen/AtmVcResMin",
+"cfg:cfgSlotGenCfgTag": "slot.{0}/gen/CfgTag",
+"cfg:cfgSlotGenFailSlot": "slot.{0}/gen/FailSlot",
+"cfg:cfgSlotGenIpVcResMax": "slot.{0}/gen/IpVcResMax",
+"cfg:cfgSlotGenIpVcResMin": "slot.{0}/gen/IpVcResMin",
+"cfg:cfgSlotGenModel": "slot.{0}/gen/Model",
+"cfg:cfgSlotGenMuxDxVcResMax": "slot.{0}/gen/MuxDxVcResMax",
+"cfg:cfgSlotGenMuxDxVcResMin": "slot.{0}/gen/MuxDxVcResMin",
+"cfg:cfgSlotGenMuxMxVcResMax": "slot.{0}/gen/MuxMxVcResMax",
+"cfg:cfgSlotGenMuxMxVcResMin": "slot.{0}/gen/MuxMxVcResMin",
+"cfg:cfgSlotGenProtMode": "slot.{0}/gen/ProtMode",
+"cfg:cfgSlotGenRtrSerPort": "slot.{0}/gen/RtrSerPort",
+"cfg:cfgSlotGenScrVcResMax": "slot.{0}/gen/ScrVcResMax",
+"cfg:cfgSlotGenScrVcResMin": "slot.{0}/gen/ScrVcResMin",
+"cfg:cfgSlotGenState": "slot.{0}/gen/State",
+"cfg:cfgSlotGenType": "slot.{0}/gen/Type",
+"cfg:cfgSlotCtlAssocMode": "slot.{0}/ctl.{1}/AssocMode",
+"cfg:cfgSlotCtlAssocSlot": "slot.{0}/ctl.{1}/AssocSlot",
+"cfg:cfgSlotCtlFunction": "slot.{0}/ctl.{1}/Function",
+"cfg:cfgSlotDecAudDelay": "slot.{0}/dec.{1}/aud.{2}/Delay",
+"cfg:cfgSlotDecAudOutLvl": "slot.{0}/dec.{1}/aud.{2}/OutLvl",
+"cfg:cfgSlotDecAudPassThrough": "slot.{0}/dec.{1}/aud.{2}/PassThrough",
+"cfg:cfgSlotDecAudChannel": "slot.{0}/dec.{1}/aud.{2}/Channel",
+"cfg:cfgSlotDecAudRtrIn": "slot.{0}/dec.{1}/aud.{2}/rtr/In",
+"cfg:cfgSlotDecAudRtrLvl": "slot.{0}/dec.{1}/aud.{2}/rtr/Lvl",
+"cfg:cfgSlotDecAudRtrOut": "slot.{0}/dec.{1}/aud.{2}/rtr/Out",
+"cfg:cfgSlotDecAudSource": "slot.{0}/dec.{1}/aud.{2}/Source",
+"cfg:cfgSlotDecAudMax": "slot.{0}/dec.{1}/AudMax",
+"cfg:cfgSlotDecPgmBissId": "slot.{0}/dec.{1}/pgm/BissId",
+"cfg:cfgSlotDecPgmBissEsw": "slot.{0}/dec.{1}/pgm/BissEsw",
+"cfg:cfgSlotDecPgmBissSw": "slot.{0}/dec.{1}/pgm/BissSw",
+"cfg:cfgSlotDecPgmDecDeg": "slot.{0}/dec.{1}/pgm/DecDeg",
+"cfg:cfgSlotDecPgmReference": "slot.{0}/dec.{1}/pgm/Reference",
+"cfg:cfgSlotDecPgmProgNum": "slot.{0}/dec.{1}/pgm/ProgNum",
+"cfg:cfgSlotDecPgmTag": "slot.{0}/dec.{1}/pgm/Tag",
+"cfg:cfgSlotDecVbiLinFldMax": "slot.{0}/dec.{1}/vbi/LinFldMax",
+"cfg:cfgSlotDecVbiLinLinMax": "slot.{0}/dec.{1}/vbi/LinLinMax",
+"cfg:cfgSlotDecVbiLinLinMin": "slot.{0}/dec.{1}/vbi/LinLinMin",
+"cfg:cfgSlotDecVbiVbiDeg": "slot.{0}/dec.{1}/vbi/VbiDeg",
+"cfg:cfgSlotDecVbiVideoIndex": "slot.{0}/dec.{1}/vbi/VideoIndex",
+"cfg:cfgSlotDecVidAspect": "slot.{0}/dec.{1}/vid/Aspect",
+"cfg:cfgSlotDecVidNoInput": "slot.{0}/dec.{1}/vid/NoInput",
+"cfg:cfgSlotDecVidOffset": "slot.{0}/dec.{1}/vid/Offset",
+"cfg:cfgSlotDecVidOsd": "slot.{0}/dec.{1}/vid/Osd",
+"cfg:cfgSlotDecVidOsdName": "slot.{0}/dec.{1}/vid/OsdName",
+"cfg:cfgSlotDecVidOsdPattern": "slot.{0}/dec.{1}/vid/OsdPattern",
+"cfg:cfgSlotDecVidOsdStat": "slot.{0}/dec.{1}/vid/OsdStat",
+"cfg:cfgSlotDecVidOsdText": "slot.{0}/dec.{1}/vid/OsdText",
+"cfg:cfgSlotDecVidRtrIn": "slot.{0}/dec.{1}/vid/rtr/In",
+"cfg:cfgSlotDecVidRtrLvl": "slot.{0}/dec.{1}/vid/rtr/Lvl",
+"cfg:cfgSlotDecVidRtrOut": "slot.{0}/dec.{1}/vid/rtr/Out",
+"cfg:cfgSlotDecVidStandard": "slot.{0}/dec.{1}/vid/Standard",
+"cfg:cfgSlotEncAudAdvAacSbrSignaling": "slot.{0}/enc.{1}/aud.{2}/adv/AacSbrSignaling",
+"cfg:cfgSlotEncAudAdvAacPsSignaling": "slot.{0}/enc.{1}/aud.{2}/adv/AacPsSignaling",
+"cfg:cfgSlotEncAudAdvAacTransport": "slot.{0}/enc.{1}/aud.{2}/adv/AacTransport",
+"cfg:cfgSlotEncAudAdvAacVersion": "slot.{0}/enc.{1}/aud.{2}/adv/AacVersion",
+"cfg:cfgSlotEncAudAdvAudProdIe": "slot.{0}/enc.{1}/aud.{2}/adv/AudProdIe",
+"cfg:cfgSlotEncAudAdvCopyright": "slot.{0}/enc.{1}/aud.{2}/adv/Copyright",
+"cfg:cfgSlotEncAudAdvDeemph": "slot.{0}/enc.{1}/aud.{2}/adv/Deemph",
+"cfg:cfgSlotEncAudAdvDialNorm": "slot.{0}/enc.{1}/aud.{2}/adv/DialNorm",
+"cfg:cfgSlotEncAudAdvLangCode": "slot.{0}/enc.{1}/aud.{2}/adv/LangCode",
+"cfg:cfgSlotEncAudAdvLangCode2": "slot.{0}/enc.{1}/aud.{2}/adv/LangCode2",
+"cfg:cfgSlotEncAudAdvMixLvl": "slot.{0}/enc.{1}/aud.{2}/adv/MixLvl",
+"cfg:cfgSlotEncAudAdvOriginal": "slot.{0}/enc.{1}/aud.{2}/adv/Original",
+"cfg:cfgSlotEncAudAdvRoomType": "slot.{0}/enc.{1}/aud.{2}/adv/RoomType",
+"cfg:cfgSlotEncAudAdvService": "slot.{0}/enc.{1}/aud.{2}/adv/Service",
+"cfg:cfgSlotEncAudAudDeg": "slot.{0}/enc.{1}/aud.{2}/AudDeg",
+"cfg:cfgSlotEncAudAudFlt": "slot.{0}/enc.{1}/aud.{2}/AudFlt",
+"cfg:cfgSlotEncAudDelay": "slot.{0}/enc.{1}/aud.{2}/Delay",
+"cfg:cfgSlotEncAudEmbedGroup": "slot.{0}/enc.{1}/aud.{2}/EmbedGroup",
+"cfg:cfgSlotEncAudEmbedChan": "slot.{0}/enc.{1}/aud.{2}/EmbedChan",
+"cfg:cfgSlotEncAudGain": "slot.{0}/enc.{1}/aud.{2}/Gain",
+"cfg:cfgSlotEncAudInLvl": "slot.{0}/enc.{1}/aud.{2}/InLvl",
+"cfg:cfgSlotEncAudInput": "slot.{0}/enc.{1}/aud.{2}/Input",
+"cfg:cfgSlotEncAudMode": "slot.{0}/enc.{1}/aud.{2}/Mode",
+"cfg:cfgSlotEncAudChannel": "slot.{0}/enc.{1}/aud.{2}/Channel",
+"cfg:cfgSlotEncAudRtrIn": "slot.{0}/enc.{1}/aud.{2}/rtr/In",
+"cfg:cfgSlotEncAudRtrLvl": "slot.{0}/enc.{1}/aud.{2}/rtr/Lvl",
+"cfg:cfgSlotEncAudRtrOut": "slot.{0}/enc.{1}/aud.{2}/rtr/Out",
+"cfg:cfgSlotEncAudStandard": "slot.{0}/enc.{1}/aud.{2}/Standard",
+"cfg:cfgSlotEncAudState": "slot.{0}/enc.{1}/aud.{2}/State",
+"cfg:cfgSlotEncPgmBissSw": "slot.{0}/enc.{1}/pgm/BissSw",
+"cfg:cfgSlotEncPgmCcSource": "slot.{0}/enc.{1}/pgm/CcSource",
+"cfg:cfgSlotEncPgmCcTran": "slot.{0}/enc.{1}/pgm/CcTran",
+"cfg:cfgSlotEncPgmCountry": "slot.{0}/enc.{1}/pgm/Country",
+"cfg:cfgSlotEncPgmDataRate": "slot.{0}/enc.{1}/pgm/DataRate",
+"cfg:cfgSlotEncPgmDataSource": "slot.{0}/enc.{1}/pgm/DataSource",
+"cfg:cfgSlotEncPgmEncryptMode": "slot.{0}/enc.{1}/pgm/EncryptMode",
+"cfg:cfgSlotEncPgmEventSched": "slot.{0}/enc.{1}/pgm/EventSched",
+"cfg:cfgSlotEncPgmName": "slot.{0}/enc.{1}/pgm/Name",
+"cfg:cfgSlotEncPgmNetworkId": "slot.{0}/enc.{1}/pgm/NetworkId",
+"cfg:cfgSlotEncPgmNoInput": "slot.{0}/enc.{1}/pgm/NoInput",
+"cfg:cfgSlotEncPgmPcrLoc": "slot.{0}/enc.{1}/pgm/PcrLoc",
+"cfg:cfgSlotEncPgmPip": "slot.{0}/enc.{1}/pgm/Pip",
+"cfg:cfgSlotEncPgmSiMode": "slot.{0}/enc.{1}/pgm/SiMode",
+"cfg:cfgSlotEncPgmSpliceEvent": "slot.{0}/enc.{1}/pgm/SpliceEvent",
+"cfg:cfgSlotEncPgmSpliceGpiMode": "slot.{0}/enc.{1}/pgm/SpliceGpiMode",
+"cfg:cfgSlotEncPgmSplicePreroll": "slot.{0}/enc.{1}/pgm/SplicePreroll",
+"cfg:cfgSlotEncPgmSpliceTrigger": "slot.{0}/enc.{1}/pgm/SpliceTrigger",
+"cfg:cfgSlotEncPgmTag": "slot.{0}/enc.{1}/pgm/Tag",
+"cfg:cfgSlotEncPgmTsRate": "slot.{0}/enc.{1}/pgm/TsRate",
+"cfg:cfgSlotEncVancSrvMax": "slot.{0}/enc.{1}/vanc/SrvMax",
+"cfg:cfgSlotEncVbiLinFldMax": "slot.{0}/enc.{1}/vbi/LinFldMax",
+"cfg:cfgSlotEncVbiLinLinMax": "slot.{0}/enc.{1}/vbi/LinLinMax",
+"cfg:cfgSlotEncVbiLinLinMin": "slot.{0}/enc.{1}/vbi/LinLinMin",
+"cfg:cfgSlotEncVbiTtxDescMax": "slot.{0}/enc.{1}/vbittxdesc/Max",
+"cfg:cfgSlotEncVancDidFilter": "slot.{0}/enc.{1}/vanc/DidFilter",
+"cfg:cfgSlotEncVancKlvRate": "slot.{0}/enc.{1}/vanc/KlvRate",
+"cfg:cfgSlotEncVancOp47Lines": "slot.{0}/enc.{1}/vanc/Op47Lines",
+"cfg:cfgSlotEncVancRate": "slot.{0}/enc.{1}/vanc/Rate",
+"cfg:cfgSlotEncVancVancDeg": "slot.{0}/enc.{1}/vanc/VancDeg",
+"cfg:cfgSlotEncVbiTtx": "slot.{0}/enc.{1}/vbi/Ttx",
+"cfg:cfgSlotEncVbiVbiDeg": "slot.{0}/enc.{1}/vbi/VbiDeg",
+"cfg:cfgSlotEncVidAfdDefault": "slot.{0}/enc.{1}/vid/AfdDefault",
+"cfg:cfgSlotEncVidAspect": "slot.{0}/enc.{1}/vid/Aspect",
+"cfg:cfgSlotEncVidDynGop": "slot.{0}/enc.{1}/vid/DynGop",
+"cfg:cfgSlotEncVidFilmDetect": "slot.{0}/enc.{1}/vid/FilmDetect",
+"cfg:cfgSlotEncVidFrameRate": "slot.{0}/enc.{1}/vid/FrameRate",
+"cfg:cfgSlotEncVidGop": "slot.{0}/enc.{1}/vid/Gop",
+"cfg:cfgSlotEncVidGopSize": "slot.{0}/enc.{1}/vid/GopSize",
+"cfg:cfgSlotEncVidInput": "slot.{0}/enc.{1}/vid/Input",
+"cfg:cfgSlotEncVidMinQuant": "slot.{0}/enc.{1}/vid/MinQuant",
+"cfg:cfgSlotEncVidOffset": "slot.{0}/enc.{1}/vid/Offset",
+"cfg:cfgSlotEncVidPreProc": "slot.{0}/enc.{1}/vid/PreProc",
+"cfg:cfgSlotEncVidProgRefresh": "slot.{0}/enc.{1}/vid/ProgRefresh",
+"cfg:cfgSlotEncVidRes": "slot.{0}/enc.{1}/vid/Res",
+"cfg:cfgSlotEncVidRtrIn": "slot.{0}/enc.{1}/vid/rtr/In",
+"cfg:cfgSlotEncVidRtrLvl": "slot.{0}/enc.{1}/vid/rtr/Lvl",
+"cfg:cfgSlotEncVidRtrOut": "slot.{0}/enc.{1}/vid/rtr/Out",
+"cfg:cfgSlotEncVidState": "slot.{0}/enc.{1}/vid/State",
+"cfg:cfgSlotEncVidVBRSelect": "slot.{0}/enc.{1}/vid/VBRSelect",
+"cfg:cfgSlotEncVidVidDeg": "slot.{0}/enc.{1}/vid/VidDeg",
+"cfg:cfgSlotEncVidVidFlt": "slot.{0}/enc.{1}/vid/VidFlt",
+"cfg:cfgSlotEncVancSrvDid": "slot.{0}/enc.{1}/vanc/srv.{2}/Did",
+"cfg:cfgSlotEncVancSrvSDid": "slot.{0}/enc.{1}/vanc/srv.{2}/SDid",
+"cfg:cfgSlotEncVbiTtxDescLangCode": "slot.{0}/enc.{1}/vbittx/desc.{2}/LangCode",
+"cfg:cfgSlotEncVbiTtxDescMagazineNum": "slot.{0}/enc.{1}/vbittx/desc.{2}/MagazineNum",
+"cfg:cfgSlotEncVbiTtxDescPageNum": "slot.{0}/enc.{1}/vbittx/desc.{2}/PageNum",
+"cfg:cfgSlotEncVbiTtxDescType": "slot.{0}/enc.{1}/vbittx/desc.{2}/Type",
+"cfg:cfgSlotEncVbiLinFunction": "slot.{0}/enc.{1}/vbi/fld.{2}/lin.{3}/Function",
+"cfg:cfgSlotEncVbiLinTestPattern": "slot.{0}/enc.{1}/vbi/fld.{2}/lin.{3}/TestPattern",
+"cfg:cfgSlotIpDhcpIpAddr": "slot.{0}/ip/dhcp.{1}/IpAddr",
+"cfg:cfgSlotIpDhcpIpMask": "slot.{0}/ip/dhcp.{1}/IpMask",
+"cfg:cfgSlotIpDhcpTag": "slot.{0}/ip/dhcp.{1}/Tag",
+"cfg:cfgSlotIpIfcDhcp": "slot.{0}/ip/ifc.{1}/Dhcp",
+"cfg:cfgSlotIpIfcIpAddr": "slot.{0}/ip/ifc.{1}/IpAddr",
+"cfg:cfgSlotIpIfcIpMask": "slot.{0}/ip/ifc.{1}/IpMask",
+"cfg:cfgSlotIpIfcVidGate": "slot.{0}/ip/ifc.{1}/VidGate",
+"cfg:cfgSlotIpIfcLink": "slot.{0}/ip/ifc.{1}/Link",
+"cfg:cfgSlotIpIfcMode": "slot.{0}/ip/ifc.{1}/Mode",
+"cfg:cfgSlotIpIfcMpegTtl": "slot.{0}/ip/ifc.{1}/MpegTtl",
+"cfg:cfgSlotIpIfcNetDeg": "slot.{0}/ip/ifc.{1}/NetDeg",
+"cfg:cfgSlotIpIfcNetFlt": "slot.{0}/ip/ifc.{1}/NetFlt",
+"cfg:cfgSlotIpIfcProtNetFlt": "slot.{0}/ip/ifc.{1}/ProtNetFlt",
+"cfg:cfgSlotIpIfcRipState": "slot.{0}/ip/ifc.{1}/RipState",
+"cfg:cfgSlotIpIfcTag": "slot.{0}/ip/ifc.{1}/Tag",
+"cfg:cfgSlotIpIfcTxArpTim": "slot.{0}/ip/ifc.{1}/TxArpTim",
+"cfg:cfgSlotIpRteDestAddr": "slot.{0}/ip/rte.{1}/DestAddr",
+"cfg:cfgSlotIpRteDestMask": "slot.{0}/ip/rte.{1}/DestMask",
+"cfg:cfgSlotIpRteHopAddr": "slot.{0}/ip/rte.{1}/HopAddr",
+"cfg:cfgSlotIpRteRowState": "slot.{0}/ip/rte.{1}/RowState",
+"cfg:cfgSlotIpRteTag": "slot.{0}/ip/rte.{1}/Tag",
+"cfg:cfgSlotIpMphsvcIpVc": "slot.{0}/ip/mphsvc.{1}/IpVc",
+"cfg:cfgSlotIpMphsvcMajChan": "slot.{0}/ip/mphsvc.{1}/MajChan",
+"cfg:cfgSlotIpMphsvcMinChan": "slot.{0}/ip/mphsvc.{1}/MinChan",
+"cfg:cfgSlotIpMphsvcDestIpAddr": "slot.{0}/ip/mphsvc.{1}/DestIpAddr",
+"cfg:cfgSlotIpMphsvcDestPortLow": "slot.{0}/ip/mphsvc.{1}/PortLow",
+"cfg:cfgSlotIpMphsvcPortCount": "slot.{0}/ip/mphsvc.{1}/PortCount",
+"cfg:cfgSlotIpMphsvcSvcName": "slot.{0}/ip/mphsvc.{1}/SvcName",
+"cfg:cfgSlotIpMphsvcLangCode1": "slot.{0}/ip/mphsvc.{1}/LangCode1",
+"cfg:cfgSlotIpMphsvcLangCode2": "slot.{0}/ip/mphsvc.{1}/LangCode2",
+"cfg:cfgSlotIpVcEnsembleId": "slot.{0}/ip/vc.{1}/EnsembleId",
+"cfg:cfgSlotIpVcFec": "slot.{0}/ip/vc.{1}/Fec",
+"cfg:cfgSlotIpVcFecOrder": "slot.{0}/ip/vc.{1}/FecOrder",
+"cfg:cfgSlotIpVcFecPeriod": "slot.{0}/ip/vc.{1}/FecPeriod",
+"cfg:cfgSlotIpVcFunction": "slot.{0}/ip/vc.{1}/Function",
+"cfg:cfgSlotIpVcIpAddr": "slot.{0}/ip/vc.{1}/IpAddr",
+"cfg:cfgSlotIpVcMcastSrc": "slot.{0}/ip/vc.{1}/McastSrc",
+"cfg:cfgSlotIpVcMpegProc": "slot.{0}/ip/vc.{1}/MpegProc",
+"cfg:cfgSlotIpVcPort": "slot.{0}/ip/vc.{1}/Port",
+"cfg:cfgSlotIpVcRowState": "slot.{0}/ip/vc.{1}/RowState",
+"cfg:cfgSlotIpVcRxRate": "slot.{0}/ip/vc.{1}/RxRate",
+"cfg:cfgSlotIpVcTag": "slot.{0}/ip/vc.{1}/Tag",
+"cfg:cfgSlotIpVcTsPerIp": "slot.{0}/ip/vc.{1}/TsPerIp",
+"cfg:cfgSlotIpVcTxRate": "slot.{0}/ip/vc.{1}/TxRate",
+"cfg:cfgSlotIpVcTxTos": "slot.{0}/ip/vc.{1}/TxTos",
+"cfg:cfgSlotIpVcVcDeg": "slot.{0}/ip/vc.{1}/VcDeg",
+"cfg:cfgSlotIpVcVcFlt": "slot.{0}/ip/vc.{1}/VcFlt",
+"cfg:cfgSlotIpVcVlid": "slot.{0}/ip/vc.{1}/Vlid",
+"cfg:cfgSlotIpVcAuxMcastSrc": "slot.{0}/ip/vcaux.{1}/McastSrc",
+"cfg:cfgSlotIpVcAuxVcIndex": "slot.{0}/ip/vcaux.{1}/VcIndex",
+"cfg:cfgSlotMuxDxIfcTag": "slot.{0}/mux/dxIfc.{1}/Tag",
+"cfg:cfgSlotMuxDxIfcNetDeg": "slot.{0}/mux/dxIfc.{1}/NetDeg",
+"cfg:cfgSlotMuxDxIfcNetFlt": "slot.{0}/mux/dxIfc.{1}/NetFlt",
+"cfg:cfgSlotMuxDxIfcSiMode": "slot.{0}/mux/dxIfc.{1}/SiMode",
+"cfg:cfgSlotMuxMxIfcBasePid": "slot.{0}/mux/mxIfc.{1}/BasePid",
+"cfg:cfgSlotMuxMxIfcCarrierFreq": "slot.{0}/mux/mxIfc.{1}/CarrierFreq",
+"cfg:cfgSlotMuxMxIfcCrslRate": "slot.{0}/mux/mxIfc.{1}/CrslRate",
+"cfg:cfgSlotMuxMxIfcCrslStream": "slot.{0}/mux/mxIfc.{1}/CrslStream",
+"cfg:cfgSlotMuxMxIfcDelivSysDesc": "slot.{0}/mux/mxIfc.{1}/DelivSysDesc",
+"cfg:cfgSlotMuxMxIfcEmmBasePid": "slot.{0}/mux/mxIfc.{1}/EmmBasePid",
+"cfg:cfgSlotMuxMxIfcNetDeg": "slot.{0}/mux/mxIfc.{1}/NetDeg",
+"cfg:cfgSlotMuxMxIfcNetworkId": "slot.{0}/mux/mxIfc.{1}/NetworkId",
+"cfg:cfgSlotMuxMxIfcPidMap": "slot.{0}/mux/mxIfc.{1}/PidMap",
+"cfg:cfgSlotMuxMxIfcSiMode": "slot.{0}/mux/mxIfc.{1}/SiMode",
+"cfg:cfgSlotMuxMxIfcTag": "slot.{0}/mux/mxIfc.{1}/Tag",
+"cfg:cfgSlotMuxMxIfcTsid": "slot.{0}/mux/mxIfc.{1}/Tsid",
+"cfg:cfgSlotMuxRxIfcMode": "slot.{0}/mux/rxIfc.{1}/Mode",
+"cfg:cfgSlotMuxRxIfcNetDeg": "slot.{0}/mux/rxIfc.{1}/NetDeg",
+"cfg:cfgSlotMuxRxIfcNetFlt": "slot.{0}/mux/rxIfc.{1}/NetFlt",
+"cfg:cfgSlotMuxRxIfcPassThrough": "slot.{0}/mux/rxIfc.{1}/PassThrough",
+"cfg:cfgSlotMuxRxIfcRtrIn": "slot.{0}/mux/rxIfc.{1}/rtr/In",
+"cfg:cfgSlotMuxRxIfcRtrLvl": "slot.{0}/mux/rxIfc.{1}/rtr/Lvl",
+"cfg:cfgSlotMuxRxIfcRtrOut": "slot.{0}/mux/rxIfc.{1}/rtr/Out",
+"cfg:cfgSlotMuxRxIfcSiMode": "slot.{0}/mux/rxIfc.{1}/SiMode",
+"cfg:cfgSlotMuxRxIfcStandard": "slot.{0}/mux/rxIfc.{1}/Standard",
+"cfg:cfgSlotMuxRxIfcTag": "slot.{0}/mux/rxIfc.{1}/Tag",
+"cfg:cfgSlotMuxTxIfcBasePid": "slot.{0}/mux/txIfc.{1}/BasePid",
+"cfg:cfgSlotMuxTxIfcCarrierFreq": "slot.{0}/mux/txIfc.{1}/CarrierFreq",
+"cfg:cfgSlotMuxTxIfcClock": "slot.{0}/mux/txIfc.{1}/Clock",
+"cfg:cfgSlotMuxTxIfcCrslRate": "slot.{0}/mux/txIfc.{1}/CrslRate",
+"cfg:cfgSlotMuxTxIfcCrslStream": "slot.{0}/mux/txIfc.{1}/CrslStream",
+"cfg:cfgSlotMuxTxIfcDelivSysDesc": "slot.{0}/mux/txIfc.{1}/DelivSysDesc",
+"cfg:cfgSlotMuxTxIfcDtpInterval": "slot.{0}/mux/txIfc.{1}/DtpInterval",
+"cfg:cfgSlotMuxTxIfcDtpNumTiers": "slot.{0}/mux/txIfc.{1}/DtpNumTiers",
+"cfg:cfgSlotMuxTxIfcEmmBasePid": "slot.{0}/mux/txIfc.{1}/EmmBasePid",
+"cfg:cfgSlotMuxTxIfcInvertSync": "slot.{0}/mux/txIfc.{1}/InvertSync",
+"cfg:cfgSlotMuxTxIfcIsdbAreaCode": "slot.{0}/mux/txIfc.{1}/isdb/AreaCode",
+"cfg:cfgSlotMuxTxIfcIsdbCountry": "slot.{0}/mux/txIfc.{1}/isdb/Country",
+"cfg:cfgSlotMuxTxIfcIsdbDstDate": "slot.{0}/mux/txIfc.{1}/isdb/DstDate",
+"cfg:cfgSlotMuxTxIfcIsdbDstTime": "slot.{0}/mux/txIfc.{1}/isdb/DstTime",
+"cfg:cfgSlotMuxTxIfcIsdbEab": "slot.{0}/mux/txIfc.{1}/isdb/Eab",
+"cfg:cfgSlotMuxTxIfcIsdbEabSignalLevel": "slot.{0}/mux/txIfc.{1}/isdb/EabSignalLevel",
+"cfg:cfgSlotMuxTxIfcIsdbGuardInterval": "slot.{0}/mux/txIfc.{1}/isdb/GuardInterval",
+"cfg:cfgSlotMuxTxIfcIsdbHierAInnerCode": "slot.{0}/mux/txIfc.{1}/isdb/HierAInnerCode",
+"cfg:cfgSlotMuxTxIfcIsdbHierAInterleave": "slot.{0}/mux/txIfc.{1}/isdb/HierAInterleave",
+"cfg:cfgSlotMuxTxIfcIsdbHierAMod": "slot.{0}/mux/txIfc.{1}/isdb/HierAMod",
+"cfg:cfgSlotMuxTxIfcIsdbHierASegments": "slot.{0}/mux/txIfc.{1}/isdb/HierASegments",
+"cfg:cfgSlotMuxTxIfcIsdbHierATran": "slot.{0}/mux/txIfc.{1}/isdb/HierATran",
+"cfg:cfgSlotMuxTxIfcIsdbHierBInnerCode": "slot.{0}/mux/txIfc.{1}/isdb/HierBInnerCode",
+"cfg:cfgSlotMuxTxIfcIsdbHierBInterleave": "slot.{0}/mux/txIfc.{1}/isdb/HierBInterleave",
+"cfg:cfgSlotMuxTxIfcIsdbHierBMod": "slot.{0}/mux/txIfc.{1}/isdb/HierBMod",
+"cfg:cfgSlotMuxTxIfcIsdbHierBSegments": "slot.{0}/mux/txIfc.{1}/isdb/HierBSegments",
+"cfg:cfgSlotMuxTxIfcIsdbHierBTran": "slot.{0}/mux/txIfc.{1}/isdb/HierBTran",
+"cfg:cfgSlotMuxTxIfcIsdbHierCInnerCode": "slot.{0}/mux/txIfc.{1}/isdb/HierCInnerCode",
+"cfg:cfgSlotMuxTxIfcIsdbHierCInterleave": "slot.{0}/mux/txIfc.{1}/isdb/HierCInterleave",
+"cfg:cfgSlotMuxTxIfcIsdbHierCMod": "slot.{0}/mux/txIfc.{1}/isdb/HierCMod",
+"cfg:cfgSlotMuxTxIfcIsdbHierCSegments": "slot.{0}/mux/txIfc.{1}/isdb/HierCSegments",
+"cfg:cfgSlotMuxTxIfcIsdbHierCTran": "slot.{0}/mux/txIfc.{1}/isdb/HierCTran",
+"cfg:cfgSlotMuxTxIfcIsdbLocalTimeOffset": "slot.{0}/mux/txIfc.{1}/isdb/LocalTimeOffset",
+"cfg:cfgSlotMuxTxIfcIsdbMode": "slot.{0}/mux/txIfc.{1}/isdb/Mode",
+"cfg:cfgSlotMuxTxIfcIsdbNextTimeOffset": "slot.{0}/mux/txIfc.{1}/isdb/NextTimeOffset",
+"cfg:cfgSlotMuxTxIfcIsdbPartialRx": "slot.{0}/mux/txIfc.{1}/isdb/PartialRx",
+"cfg:cfgSlotMuxTxIfcIsdbRegion": "slot.{0}/mux/txIfc.{1}/isdb/Region",
+"cfg:cfgSlotMuxTxIfcIsdbRemoteControl": "slot.{0}/mux/txIfc.{1}/isdb/RemoteControl",
+"cfg:cfgSlotMuxTxIfcLoop": "slot.{0}/mux/txIfc.{1}/Loop",
+"cfg:cfgSlotMuxTxIfcMode": "slot.{0}/mux/txIfc.{1}/Mode",
+"cfg:cfgSlotMuxTxIfcNetDeg": "slot.{0}/mux/txIfc.{1}/NetDeg",
+"cfg:cfgSlotMuxTxIfcNetFlt": "slot.{0}/mux/txIfc.{1}/NetFlt",
+"cfg:cfgSlotMuxTxIfcNetworkId": "slot.{0}/mux/txIfc.{1}/NetworkId",
+"cfg:cfgSlotMuxTxIfcPassThrough": "slot.{0}/mux/txIfc.{1}/PassThrough",
+"cfg:cfgSlotMuxTxIfcPidMap": "slot.{0}/mux/txIfc.{1}/PidMap",
+"cfg:cfgSlotMuxTxIfcRate": "slot.{0}/mux/txIfc.{1}/Rate",
+"cfg:cfgSlotMuxTxIfcRtrIn": "slot.{0}/mux/txIfc.{1}/rtr/In",
+"cfg:cfgSlotMuxTxIfcRtrLvl": "slot.{0}/mux/txIfc.{1}/rtr/Lvl",
+"cfg:cfgSlotMuxTxIfcRtrOut": "slot.{0}/mux/txIfc.{1}/rtr/Out",
+"cfg:cfgSlotMuxTxIfcSiMode": "slot.{0}/mux/txIfc.{1}/SiMode",
+"cfg:cfgSlotMuxTxIfcStandard": "slot.{0}/mux/txIfc.{1}/Standard",
+"cfg:cfgSlotMuxTxIfcTag": "slot.{0}/mux/txIfc.{1}/Tag",
+"cfg:cfgSlotMuxTxIfcTsid": "slot.{0}/mux/txIfc.{1}/Tsid",
+"cfg:cfgSlotMuxDxVcAudFilter": "slot.{0}/mux/dxVc.{1}/AudFilter",
+"cfg:cfgSlotMuxDxVcDataFilter": "slot.{0}/mux/dxVc.{1}/DataFilter",
+"cfg:cfgSlotMuxDxVcDropCa": "slot.{0}/mux/dxVc.{1}/DropCa",
+"cfg:cfgSlotMuxDxVcFunction": "slot.{0}/mux/dxVc.{1}/Function",
+"cfg:cfgSlotMuxDxVcPid": "slot.{0}/mux/dxVc.{1}/Pid",
+"cfg:cfgSlotMuxDxVcIfc": "slot.{0}/mux/dxVc.{1}/Ifc",
+"cfg:cfgSlotMuxDxVcProgNum": "slot.{0}/mux/dxVc.{1}/ProgNum",
+"cfg:cfgSlotMuxDxVcRate": "slot.{0}/mux/dxVc.{1}/Rate",
+"cfg:cfgSlotMuxDxVcRowState": "slot.{0}/mux/dxVc.{1}/RowState",
+"cfg:cfgSlotMuxDxVcTag": "slot.{0}/mux/dxVc.{1}/Tag",
+"cfg:cfgSlotMuxDxVcVcDeg": "slot.{0}/mux/dxVc.{1}/VcDeg",
+"cfg:cfgSlotMuxDxVcVcFlt": "slot.{0}/mux/dxVc.{1}/VcFlt",
+"cfg:cfgSlotMuxMxVcBissSw": "slot.{0}/mux/mxVc.{1}/BissSw",
+"cfg:cfgSlotMuxMxVcDescriptors": "slot.{0}/mux/mxVc.{1}/Descriptors",
+"cfg:cfgSlotMuxMxVcDropCa": "slot.{0}/mux/mxVc.{1}/DropCa",
+"cfg:cfgSlotMuxMxVcEncryptMode": "slot.{0}/mux/mxVc.{1}/EncryptMode",
+"cfg:cfgSlotMuxMxVcFunction": "slot.{0}/mux/mxVc.{1}/Function",
+"cfg:cfgSlotMuxMxVcPid": "slot.{0}/mux/mxVc.{1}/Pid",
+"cfg:cfgSlotMuxMxVcIfc": "slot.{0}/mux/mxVc.{1}/Ifc",
+"cfg:cfgSlotMuxMxVcIsdbHierarchy": "slot.{0}/mux/mxVc.{1}/IsdbHierarchy",
+"cfg:cfgSlotMuxMxVcIsdbPartialVc": "slot.{0}/mux/mxVc.{1}/IsdbPartialVc",
+"cfg:cfgSlotMuxMxVcMajorChan": "slot.{0}/mux/mxVc.{1}/MajorChan",
+"cfg:cfgSlotMuxMxVcMinorChan": "slot.{0}/mux/mxVc.{1}/MinorChan",
+"cfg:cfgSlotMuxMxVcPgmAudPid": "slot.{0}/mux/mxVc.{1}/PgmAudPid",
+"cfg:cfgSlotMuxMxVcPgmDataPid": "slot.{0}/mux/mxVc.{1}/PgmDataPid",
+"cfg:cfgSlotMuxMxVcPgmEcmPid": "slot.{0}/mux/mxVc.{1}/PgmEcmPid",
+"cfg:cfgSlotMuxMxVcPgmPcrPid": "slot.{0}/mux/mxVc.{1}/PgmPcrPid",
+"cfg:cfgSlotMuxMxVcPgmPmtPid": "slot.{0}/mux/mxVc.{1}/PgmPmtPid",
+"cfg:cfgSlotMuxMxVcPgmVidPid": "slot.{0}/mux/mxVc.{1}/PgmVidPid",
+"cfg:cfgSlotMuxMxVcProgNum": "slot.{0}/mux/mxVc.{1}/ProgNum",
+"cfg:cfgSlotMuxMxVcProtection": "slot.{0}/mux/mxVc.{1}/Protection",
+"cfg:cfgSlotMuxMxVcRate": "slot.{0}/mux/mxVc.{1}/Rate",
+"cfg:cfgSlotMuxMxVcRowState": "slot.{0}/mux/mxVc.{1}/RowState",
+"cfg:cfgSlotMuxMxVcScg": "slot.{0}/mux/mxVc.{1}/Scg",
+"cfg:cfgSlotMuxMxVcSmDistIpAddr": "slot.{0}/mux/mxVc.{1}/SmDistIpAddr",
+"cfg:cfgSlotMuxMxVcSmDistSlot": "slot.{0}/mux/mxVc.{1}/SmDistSlot",
+"cfg:cfgSlotMuxMxVcSmMaxRate": "slot.{0}/mux/mxVc.{1}/SmMaxRate",
+"cfg:cfgSlotMuxMxVcSmMinRate": "slot.{0}/mux/mxVc.{1}/SmMinRate",
+"cfg:cfgSlotMuxMxVcSmPriority": "slot.{0}/mux/mxVc.{1}/SmPriority",
+"cfg:cfgSlotMuxMxVcStatmux": "slot.{0}/mux/mxVc.{1}/Statmux",
+"cfg:cfgSlotMuxMxVcStreamType": "slot.{0}/mux/mxVc.{1}/StreamType",
+"cfg:cfgSlotMuxMxVcTag": "slot.{0}/mux/mxVc.{1}/Tag",
+"cfg:cfgSlotMuxMxVcVcDeg": "slot.{0}/mux/mxVc.{1}/VcDeg",
+"cfg:cfgSlotMuxMxVcVcFlt": "slot.{0}/mux/mxVc.{1}/VcFlt",
+"cfg:cfgSlotMuxMxVcVisibleService": "slot.{0}/mux/mxVc.{1}/VisibleService",
+"cfg:cfgSlotMuxMxVcMphParadeId": "slot.{0}/mux/mxVc.{1}/MphParadeId",
+"cfg:cfgSlotMuxMxVcMphEnsemble": "slot.{0}/mux/mxVc.{1}/MphEnsemble",
+"cfg:cfgSlotMuxMxVcMphNoG": "slot.{0}/mux/mxVc.{1}/MphNoG",
+"cfg:cfgSlotMuxMxVcMphScccA": "slot.{0}/mux/mxVc.{1}/MphScccA",
+"cfg:cfgSlotMuxMxVcMphScccB": "slot.{0}/mux/mxVc.{1}/MphScccB",
+"cfg:cfgSlotMuxMxVcMphScccC": "slot.{0}/mux/mxVc.{1}/MphScccC",
+"cfg:cfgSlotMuxMxVcMphScccD": "slot.{0}/mux/mxVc.{1}/MphScccD",
+"cfg:cfgSlotMuxMxVcMphBlockMode": "slot.{0}/mux/mxVc.{1}/MphBlockMode",
+"cfg:cfgSlotMuxMxVcMphCodeMode": "slot.{0}/mux/mxVc.{1}/MphCodeMode",
+"cfg:cfgSlotMuxMxVcMphRepCycle": "slot.{0}/mux/mxVc.{1}/MphRepCycle",
+"stat:statSysGenCfgSeq": "sys/gen/CfgSeq",
+"stat:statSysGenChassis": "sys/gen/Chassis",
+"stat:statSysGenChassisName": "sys/gen/ChassisName",
+"stat:statSysGenDate": "sys/gen/Date",
+"stat:statSysGenFeatures": "sys/gen/Features",
+"stat:statSysGenFwBuild": "sys/gen/FwBuild",
+"stat:statSysGenFwDate": "sys/gen/FwDate",
+"stat:statSysGenFwIdent": "sys/gen/FwIdent",
+"stat:statSysGenFwTitle": "sys/gen/FwTitle",
+"stat:statSysGenRefSource": "sys/gen/RefSource",
+"stat:statSysGenLedAlarm": "sys/gen/LedAlarm",
+"stat:statSysGenLedInput": "sys/gen/LedInput",
+"stat:statSysGenLedModule": "sys/gen/LedModule",
+"stat:statSysGenLedSystem": "sys/gen/LedSystem",
+"stat:statSysGenMfgDate": "sys/gen/MfgDate",
+"stat:statSysGenModel": "sys/gen/Model",
+"stat:statSysGenEval": "sys/gen/Eval",
+"stat:statSysGenSerNum": "sys/gen/SerNum",
+"stat:cfgSysGenTag": "sys/gen/Tag",
+"stat:statSysGenTime": "sys/gen/Time",
+"stat:statSysGenVersion": "sys/gen/Version",
+"stat:statSysMechFpdFlt": "sys/mech/FpdFlt",
+"stat:statSysMechFan1Flt": "sys/mech/Fan1Flt",
+"stat:statSysMechFan2Flt": "sys/mech/Fan2Flt",
+"stat:statSysMechPwrFlt": "sys/mech/PwrFlt",
+"stat:statSysMechPwr1Flt": "sys/mech/Pwr1Flt",
+"stat:statSysMechPwr1Pres": "sys/mech/Pwr1Pres",
+"stat:statSysMechPwr2Flt": "sys/mech/Pwr2Flt",
+"stat:statSysMechPwr2Pres": "sys/mech/Pwr2Pres",
+"stat:statSysMechTemp": "sys/mech/Temp",
+"stat:statSysMechVolt1Flt": "sys/mech/Volt1Flt",
+"stat:statSysMechVolt2Flt": "sys/mech/Volt2Flt",
+"stat:statSysMechVolt3Flt": "sys/mech/Volt3Flt",
+"stat:statSysMechVolt4Flt": "sys/mech/Volt4Flt",
+"stat:statSysIpEthLink": "sys/ip/eth/Link",
+"stat:statSysIpEthMacAddr": "sys/ip/eth/MacAddr",
+"stat:statSysGpiStatus": "sys/gpi.{0}/Status",
+"stat:statSysGpoFault": "sys/gpo.{0}/Fault",
+"stat:statSysGpoStatus": "sys/gpo.{0}/Status",
+"stat:statSysSerMode": "sys/ser.{0}/Mode",
+"stat:statSysSerRxChars": "sys/ser.{0}/RxChars",
+"stat:statSysSerRxIpChars": "sys/ser.{0}/RxIpChars",
+"stat:statSysSerState": "sys/ser.{0}/State",
+"stat:statSysSerTxChars": "sys/ser.{0}/TxChars",
+"stat:statSysSerTxIpChars": "sys/ser.{0}/TxIpChars",
+"stat:statSlotGenExtFailAddr": "slot.{0}/gen/ExtFailAddr",
+"stat:statSlotGenExtFailSlot": "slot.{0}/gen/ExtFailSlot",
+"stat:statSlotGenExtProtAddr": "slot.{0}/gen/ExtProtAddr",
+"stat:statSlotGenExtProtSlot": "slot.{0}/gen/ExtProtSlot",
+"stat:statSlotGenFailSlot": "slot.{0}/gen/FailSlot",
+"stat:statSlotGenFault": "slot.{0}/gen/Fault",
+"stat:statSlotGenFeatures": "slot.{0}/gen/Features",
+"stat:statSlotGenLed1": "slot.{0}/gen/Led1",
+"stat:statSlotGenLed2": "slot.{0}/gen/Led2",
+"stat:statSlotGenLed3": "slot.{0}/gen/Led3",
+"stat:statSlotGenLed4": "slot.{0}/gen/Led4",
+"stat:statSlotGenLed5": "slot.{0}/gen/Led5",
+"stat:statSlotGenModel": "slot.{0}/gen/Model",
+"stat:statSlotGenProtAvail": "slot.{0}/gen/ProtAvail",
+"stat:statSlotGenSerNum": "slot.{0}/gen/SerNum",
+"stat:statSlotGenVersion": "slot.{0}/gen/Version",
+"stat:statSlotGenSoftwareFlt": "slot.{0}/gen/SoftwareFlt",
+"stat:statSlotGenStatus": "slot.{0}/gen/Status",
+"stat:statSlotGenType": "slot.{0}/gen/Type"
+},
+"fmt": {
+"cfg:statSysGenChassis": {
+"enum": {
+"1": "vr-1700-ac"
+}
+},
+"cfg:cfgSysAlmAudDegSev": {
+"enum": {
+"3": "major"
+}
+},
+"cfg:cfgSysAlmAudFltSev": {
+"enum": {
+"3": "major"
+}
+},
+"cfg:cfgSysAlmDecDegSev": {
+"enum": {
+"1": "warning"
+}
+},
+"cfg:cfgSysAlmModDegSev": {
+"enum": {
+"1": "warning"
+}
+},
+"cfg:cfgSysAlmModFltSev": {
+"enum": {
+"3": "major"
+}
+},
+"cfg:cfgSysAlmNetDegSev": {
+"enum": {
+"1": "warning"
+}
+},
+"cfg:cfgSysAlmNetFltSev": {
+"enum": {
+"0": "none"
+}
+},
+"cfg:cfgSysAlmSrvDegSev": {
+"enum": {
+"1": "warning"
+}
+},
+"cfg:cfgSysAlmSrvFltSev": {
+"enum": {
+"3": "major"
+}
+},
+"cfg:cfgSysAlmSysDegSev": {
+"enum": {
+"3": "major"
+}
+},
+"cfg:cfgSysAlmSysFltSev": {
+"enum": {
+"3": "major"
+}
+},
+"cfg:cfgSysAlmVancDegSev": {
+"enum": {
+"1": "warning"
+}
+},
+"cfg:cfgSysAlmVbiDegSev": {
+"enum": {
+"1": "warning"
+}
+},
+"cfg:cfgSysAlmVcDegSev": {
+"enum": {
+"1": "warning"
+}
+},
+"cfg:cfgSysAlmVcFltSev": {
+"enum": {
+"3": "major"
+}
+},
+"cfg:cfgSysAlmVidDegSev": {
+"enum": {
+"1": "warning"
+}
+},
+"cfg:cfgSysAlmVidFltSev": {
+"enum": {
+"3": "major"
+}
+},
+"cfg:cfgSysCtlCcsp": {
+"enum": {
+"0": "disable"
+}
+},
+"cfg:cfgSysCtlFpd": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSysCtlFtp": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSysCtlHttp": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSysCtlRip": {
+"enum": {
+"0": "disable"
+}
+},
+"cfg:cfgSysCtlSnmp": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSysCtlTelnet": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSysGenDstAction": {
+"enum": {
+"0": "off"
+}
+},
+"cfg:cfgSysGenProtAddr": {
+"enum": {
+"0": "single-mac"
+}
+},
+"cfg:cfgSysGenRefSource": {
+"enum": {
+"0": "ext-NTSC"
+}
+},
+"cfg:cfgSysIpEthDhcp": {
+"enum": {
+"0": "disable"
+}
+},
+"cfg:cfgSysIpEthRipState": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSysCaScgRowState": {
+"enum": {
+"0": "inactive"
+}
+},
+"cfg:cfgSysCaSystemRowState": {
+"enum": {
+"0": "inactive"
+}
+},
+"cfg:cfgSysCaSystemVendor": {
+"enum": {
+"1": "Irdeto"
+}
+},
+"cfg:cfgSysGpiFunction": {
+"enum": {
+"0": "none"
+}
+},
+"cfg:cfgSysGpoFunction": {
+"enum": {
+"0": "open"
+}
+},
+"cfg:cfgSysIpLisNetworkType": {
+"enum": {
+"0": "mesh"
+}
+},
+"cfg:cfgSysIpLisRipState": {
+"enum": {
+"0": "disable"
+}
+},
+"cfg:cfgSysSerBaud": {
+"enum": {
+"0": "9600"
+},
+"curto": true
+},
+"cfg:cfgSysSerFunction": {
+"enum": {
+"0": "rtr-Leitch"
+}
+},
+"cfg:cfgSysTrapMinSev": {
+"enum": {
+"1": "warning",
+"4": "critical",
+"0": "none"
+}
+},
+"cfg:cfgSysXcRole": {
+"enum": {
+"0": "primary"
+}
+},
+"cfg:cfgSysXcRowState": {
+"enum": {
+"1": "active"
+}
+},
+"cfg:cfgSlotGenModel": {
+"enum": {
+"68": "sys-a22-std",
+"0": "none",
+"72": "aud-d14-enc-m",
+"93": "gbe-c11-vipa",
+"37": "tmx-m12-mux",
+"107": "enc-a21-hd-m",
+"120": "tmx-m14-tnl4"
+}
+},
+"cfg:cfgSlotGenProtMode": {
+"enum": {
+"1": "protectedBy-2",
+"17": "backup",
+"0": "unprotected"
+}
+},
+"cfg:cfgSlotGenState": {
+"enum": {
+"1": "enable",
+"0": "disable"
+}
+},
+"cfg:cfgSlotGenType": {
+"enum": {
+"67": "sys-a22",
+"0": "none",
+"69": "aud-d14",
+"42": "gbe-c11",
+"7": "tmx-m12",
+"102": "enc-a21",
+"119": "tmx-m14"
+}
+},
+"cfg:cfgSlotCtlAssocMode": {
+"enum": {
+"0": "standalone"
+}
+},
+"cfg:cfgSlotCtlFunction": {
+"enum": {
+"2": "encode",
+"0": "off"
+}
+},
+"cfg:cfgSlotDecAudOutLvl": {
+"enum": {
+"0": "pro24"
+}
+},
+"cfg:cfgSlotDecAudPassThrough": {
+"enum": {
+"0": "disable"
+}
+},
+"cfg:cfgSlotDecAudSource": {
+"enum": {
+"0": "stream"
+}
+},
+"cfg:cfgSlotDecPgmDecDeg": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSlotDecPgmReference": {
+"enum": {
+"0": "off"
+}
+},
+"cfg:cfgSlotDecVbiVbiDeg": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSlotDecVbiVideoIndex": {
+"enum": {
+"1": "auto"
+}
+},
+"cfg:cfgSlotDecVidAspect": {
+"enum": {
+"0": "unknown"
+}
+},
+"cfg:cfgSlotDecVidNoInput": {
+"enum": {
+"0": "still"
+}
+},
+"cfg:cfgSlotDecVidOsd": {
+"enum": {
+"0": "disable"
+}
+},
+"cfg:cfgSlotDecVidOsdName": {
+"enum": {
+"0": "disable"
+}
+},
+"cfg:cfgSlotDecVidOsdPattern": {
+"enum": {
+"0": "none"
+}
+},
+"cfg:cfgSlotDecVidOsdStat": {
+"enum": {
+"0": "disable"
+}
+},
+"cfg:cfgSlotDecVidStandard": {
+"enum": {
+"0": "auto"
+}
+},
+"cfg:cfgSlotEncAudAdvAacSbrSignaling": {
+"enum": {
+"0": "auto"
+}
+},
+"cfg:cfgSlotEncAudAdvAacPsSignaling": {
+"enum": {
+"0": "auto"
+}
+},
+"cfg:cfgSlotEncAudAdvAacTransport": {
+"enum": {
+"0": "auto"
+}
+},
+"cfg:cfgSlotEncAudAdvAacVersion": {
+"enum": {
+"0": "auto"
+}
+},
+"cfg:cfgSlotEncAudAdvAudProdIe": {
+"enum": {
+"0": "off"
+}
+},
+"cfg:cfgSlotEncAudAdvCopyright": {
+"enum": {
+"1": "on"
+}
+},
+"cfg:cfgSlotEncAudAdvDeemph": {
+"enum": {
+"0": "off"
+}
+},
+"cfg:cfgSlotEncAudAdvOriginal": {
+"enum": {
+"1": "on"
+}
+},
+"cfg:cfgSlotEncAudAdvRoomType": {
+"enum": {
+"2": "small"
+}
+},
+"cfg:cfgSlotEncAudAdvService": {
+"enum": {
+"0": "complete-main"
+}
+},
+"cfg:cfgSlotEncAudAudDeg": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSlotEncAudAudFlt": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSlotEncAudGain": {
+"dec": 1
+},
+"cfg:cfgSlotEncAudInLvl": {
+"enum": {
+"0": "pro24"
+}
+},
+"cfg:cfgSlotEncAudInput": {
+"enum": {
+"2": "digital",
+"3": "embedded"
+}
+},
+"cfg:cfgSlotEncAudMode": {
+"enum": {
+"0": "stereo"
+}
+},
+"cfg:cfgSlotEncAudStandard": {
+"enum": {
+"13": "mpeg-192k",
+"10": "mpeg-128k",
+"8": "mpeg-96k",
+"66": "aac-he-128k"
+}
+},
+"cfg:cfgSlotEncAudState": {
+"enum": {
+"1": "enable",
+"0": "disable"
+}
+},
+"cfg:cfgSlotEncPgmCcSource": {
+"enum": {
+"3": "none",
+"2": "vanc"
+}
+},
+"cfg:cfgSlotEncPgmCcTran": {
+"enum": {
+"0": "none",
+"2": "as-needed"
+}
+},
+"cfg:cfgSlotEncPgmDataRate": {
+"dec": 2
+},
+"cfg:cfgSlotEncPgmDataSource": {
+"enum": {
+"0": "none"
+}
+},
+"cfg:cfgSlotEncPgmEncryptMode": {
+"enum": {
+"0": "none"
+}
+},
+"cfg:cfgSlotEncPgmNoInput": {
+"enum": {
+"0": "black"
+}
+},
+"cfg:cfgSlotEncPgmPcrLoc": {
+"enum": {
+"1": "separate"
+}
+},
+"cfg:cfgSlotEncPgmPip": {
+"enum": {
+"0": "off"
+}
+},
+"cfg:cfgSlotEncPgmSiMode": {
+"enum": {
+"0": "mpeg",
+"5": "isdb-tb-fixed"
+}
+},
+"cfg:cfgSlotEncPgmSpliceEvent": {
+"enum": {
+"1": "enable",
+"0": "disable"
+}
+},
+"cfg:cfgSlotEncPgmSpliceGpiMode": {
+"enum": {
+"1": "close-in-out"
+}
+},
+"cfg:cfgSlotEncPgmSplicePreroll": {
+"dec": 3
+},
+"cfg:cfgSlotEncPgmSpliceTrigger": {
+"enum": {
+"0": "none"
+}
+},
+"cfg:cfgSlotEncPgmTsRate": {
+"dec": 4
+},
+"cfg:cfgSlotEncVancDidFilter": {
+"enum": {
+"0": "disable",
+"1": "enable"
+}
+},
+"cfg:cfgSlotEncVancKlvRate": {
+"dec": 2
+},
+"cfg:cfgSlotEncVancRate": {
+"dec": 2
+},
+"cfg:cfgSlotEncVancVancDeg": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSlotEncVbiTtx": {
+"enum": {
+"2": "en-301-775"
+}
+},
+"cfg:cfgSlotEncVbiVbiDeg": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSlotEncVidAfdDefault": {
+"enum": {
+"0": "none"
+}
+},
+"cfg:cfgSlotEncVidAspect": {
+"enum": {
+"0": "4x3",
+"1": "16x9"
+},
+"curto": true
+},
+"cfg:cfgSlotEncVidDynGop": {
+"enum": {
+"0": "disable"
+}
+},
+"cfg:cfgSlotEncVidFilmDetect": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSlotEncVidFrameRate": {
+"enum": {
+"0": "auto"
+},
+"curto": true
+},
+"cfg:cfgSlotEncVidGop": {
+"enum": {
+"4": "2B-open",
+"9": "3BH-open"
+},
+"curto": true
+},
+"cfg:cfgSlotEncVidGopSize": {
+"enum": {
+"2": "long",
+"4": "ultra-long"
+}
+},
+"cfg:cfgSlotEncVidInput": {
+"enum": {
+"0": "auto",
+"20": "sdi-1080-29"
+}
+},
+"cfg:cfgSlotEncVidPreProc": {
+"enum": {
+"0": "auto"
+}
+},
+"cfg:cfgSlotEncVidProgRefresh": {
+"enum": {
+"0": "none"
+}
+},
+"cfg:cfgSlotEncVidRes": {
+"enum": {
+"13": "std-1920-420"
+}
+},
+"cfg:cfgSlotEncVidState": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSlotEncVidVBRSelect": {
+"enum": {
+"0": "disable"
+}
+},
+"cfg:cfgSlotEncVidVidDeg": {
+"enum": {
+"1": "enable",
+"0": "disable"
+}
+},
+"cfg:cfgSlotEncVidVidFlt": {
+"enum": {
+"1": "enable",
+"0": "disable"
+}
+},
+"cfg:cfgSlotEncVbiLinFunction": {
+"enum": {
+"0": "none",
+"5": "closedCaption"
+}
+},
+"cfg:cfgSlotEncVbiLinTestPattern": {
+"enum": {
+"0": "none",
+"1": "ntsc-75colorbars"
+}
+},
+"cfg:cfgSlotIpIfcDhcp": {
+"enum": {
+"0": "disable"
+}
+},
+"cfg:cfgSlotIpIfcLink": {
+"enum": {
+"8": "auto"
+}
+},
+"cfg:cfgSlotIpIfcMode": {
+"enum": {
+"0": "trunk-full"
+}
+},
+"cfg:cfgSlotIpIfcNetDeg": {
+"enum": {
+"1": "enable",
+"0": "disable"
+}
+},
+"cfg:cfgSlotIpIfcNetFlt": {
+"enum": {
+"1": "enable",
+"0": "disable"
+}
+},
+"cfg:cfgSlotIpIfcProtNetFlt": {
+"enum": {
+"0": "disable"
+}
+},
+"cfg:cfgSlotIpIfcRipState": {
+"enum": {
+"1": "enable",
+"0": "disable"
+}
+},
+"cfg:cfgSlotIpRteRowState": {
+"enum": {
+"1": "active"
+}
+},
+"cfg:cfgSlotIpVcFec": {
+"enum": {
+"0": "none",
+"1": "low"
+}
+},
+"cfg:cfgSlotIpVcFunction": {
+"enum": {
+"0": "ipoa",
+"2": "mpeg-rtp-tx",
+"1": "mpeg-rtp-rx"
+}
+},
+"cfg:cfgSlotIpVcMpegProc": {
+"enum": {
+"1": "cbr",
+"0": "vbr"
+}
+},
+"cfg:cfgSlotIpVcRowState": {
+"enum": {
+"1": "active"
+}
+},
+"cfg:cfgSlotIpVcRxRate": {
+"dec": 2
+},
+"cfg:cfgSlotIpVcTxRate": {
+"dec": 2
+},
+"cfg:cfgSlotIpVcVcDeg": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSlotIpVcVcFlt": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSlotMuxDxIfcNetDeg": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSlotMuxDxIfcNetFlt": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSlotMuxDxIfcSiMode": {
+"enum": {
+"3": "mpeg"
+}
+},
+"cfg:cfgSlotMuxMxIfcCarrierFreq": {
+"dec": 6
+},
+"cfg:cfgSlotMuxMxIfcCrslRate": {
+"dec": 6
+},
+"cfg:cfgSlotMuxMxIfcCrslStream": {
+"enum": {
+"0": "disable"
+}
+},
+"cfg:cfgSlotMuxMxIfcNetDeg": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSlotMuxMxIfcPidMap": {
+"enum": {
+"0": "auto"
+}
+},
+"cfg:cfgSlotMuxMxIfcSiMode": {
+"enum": {
+"2": "dvb",
+"3": "mpeg"
+}
+},
+"cfg:cfgSlotMuxRxIfcMode": {
+"enum": {
+"1": "rxOnly",
+"0": "off"
+}
+},
+"cfg:cfgSlotMuxRxIfcNetDeg": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSlotMuxRxIfcNetFlt": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSlotMuxRxIfcPassThrough": {
+"enum": {
+"0": "disable",
+"1": "enable"
+}
+},
+"cfg:cfgSlotMuxRxIfcSiMode": {
+"enum": {
+"3": "mpeg"
+}
+},
+"cfg:cfgSlotMuxRxIfcStandard": {
+"enum": {
+"0": "auto"
+}
+},
+"cfg:cfgSlotMuxTxIfcCarrierFreq": {
+"dec": 6
+},
+"cfg:cfgSlotMuxTxIfcClock": {
+"enum": {
+"2": "external",
+"0": "internal"
+}
+},
+"cfg:cfgSlotMuxTxIfcCrslRate": {
+"dec": 6
+},
+"cfg:cfgSlotMuxTxIfcCrslStream": {
+"enum": {
+"0": "disable"
+}
+},
+"cfg:cfgSlotMuxTxIfcInvertSync": {
+"enum": {
+"0": "disable"
+}
+},
+"cfg:cfgSlotMuxTxIfcIsdbEab": {
+"enum": {
+"0": "off"
+}
+},
+"cfg:cfgSlotMuxTxIfcIsdbGuardInterval": {
+"enum": {
+"1": "1/8",
+"2": "1/16"
+},
+"curto": true
+},
+"cfg:cfgSlotMuxTxIfcIsdbHierAInnerCode": {
+"enum": {
+"1": "2/3"
+},
+"curto": true
+},
+"cfg:cfgSlotMuxTxIfcIsdbHierAInterleave": {
+"enum": {
+"3": "4"
+},
+"curto": true
+},
+"cfg:cfgSlotMuxTxIfcIsdbHierAMod": {
+"enum": {
+"1": "qpsk"
+},
+"curto": true
+},
+"cfg:cfgSlotMuxTxIfcIsdbHierBInnerCode": {
+"enum": {
+"2": "3/4"
+},
+"curto": true
+},
+"cfg:cfgSlotMuxTxIfcIsdbHierBInterleave": {
+"enum": {
+"2": "2"
+},
+"curto": true
+},
+"cfg:cfgSlotMuxTxIfcIsdbHierBMod": {
+"enum": {
+"3": "64qam"
+},
+"curto": true
+},
+"cfg:cfgSlotMuxTxIfcIsdbHierCInnerCode": {
+"enum": {
+"2": "3/4"
+},
+"curto": true
+},
+"cfg:cfgSlotMuxTxIfcIsdbHierCInterleave": {
+"enum": {
+"2": "2"
+},
+"curto": true
+},
+"cfg:cfgSlotMuxTxIfcIsdbHierCMod": {
+"enum": {
+"3": "64qam"
+},
+"curto": true
+},
+"cfg:cfgSlotMuxTxIfcIsdbPartialRx": {
+"enum": {
+"1": "enable",
+"0": "disable"
+}
+},
+"cfg:cfgSlotMuxTxIfcLoop": {
+"enum": {
+"0": "off"
+}
+},
+"cfg:cfgSlotMuxTxIfcMode": {
+"enum": {
+"1": "txOnly",
+"3": "link-1",
+"2": "off"
+}
+},
+"cfg:cfgSlotMuxTxIfcNetDeg": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSlotMuxTxIfcNetFlt": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSlotMuxTxIfcPassThrough": {
+"enum": {
+"0": "disable",
+"1": "enable"
+}
+},
+"cfg:cfgSlotMuxTxIfcPidMap": {
+"enum": {
+"1": "manual",
+"0": "auto"
+}
+},
+"cfg:cfgSlotMuxTxIfcRate": {
+"dec": 6
+},
+"cfg:cfgSlotMuxTxIfcSiMode": {
+"enum": {
+"4": "isdb-tb",
+"3": "mpeg"
+}
+},
+"cfg:cfgSlotMuxTxIfcStandard": {
+"enum": {
+"7": "asi-isdb",
+"2": "asi-204-cbr",
+"0": "asi-188-cbr"
+}
+},
+"cfg:cfgSlotMuxDxVcDropCa": {
+"enum": {
+"0": "disable"
+}
+},
+"cfg:cfgSlotMuxDxVcFunction": {
+"enum": {
+"2": "pid",
+"0": "program"
+}
+},
+"cfg:cfgSlotMuxDxVcIfc": {
+"enum": {
+"0": "rx-1",
+"12": "mx-1"
+}
+},
+"cfg:cfgSlotMuxDxVcRate": {
+"dec": 2
+},
+"cfg:cfgSlotMuxDxVcRowState": {
+"enum": {
+"1": "active"
+}
+},
+"cfg:cfgSlotMuxDxVcVcDeg": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSlotMuxDxVcVcFlt": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSlotMuxMxVcDropCa": {
+"enum": {
+"0": "disable"
+}
+},
+"cfg:cfgSlotMuxMxVcEncryptMode": {
+"enum": {
+"0": "none"
+}
+},
+"cfg:cfgSlotMuxMxVcFunction": {
+"enum": {
+"0": "program",
+"2": "pid"
+}
+},
+"cfg:cfgSlotMuxMxVcIfc": {
+"enum": {
+"12": "mx-1",
+"2": "tx-1"
+}
+},
+"cfg:cfgSlotMuxMxVcIsdbHierarchy": {
+"enum": {
+"1": "b",
+"0": "a"
+}
+},
+"cfg:cfgSlotMuxMxVcProtection": {
+"enum": {
+"0": "high"
+}
+},
+"cfg:cfgSlotMuxMxVcRate": {
+"dec": 2
+},
+"cfg:cfgSlotMuxMxVcRowState": {
+"enum": {
+"1": "active"
+}
+},
+"cfg:cfgSlotMuxMxVcSmMaxRate": {
+"dec": 2
+},
+"cfg:cfgSlotMuxMxVcSmMinRate": {
+"dec": 2
+},
+"cfg:cfgSlotMuxMxVcStatmux": {
+"enum": {
+"0": "disable"
+}
+},
+"cfg:cfgSlotMuxMxVcVcDeg": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSlotMuxMxVcVcFlt": {
+"enum": {
+"1": "enable"
+}
+},
+"cfg:cfgSlotMuxMxVcVisibleService": {
+"enum": {
+"1": "on"
+}
+},
+"cfg:cfgSlotMuxMxVcMphEnsemble": {
+"enum": {
+"0": "primary"
+}
+},
+"cfg:cfgSlotMuxMxVcMphScccA": {
+"enum": {
+"0": "1/2"
+},
+"curto": true
+},
+"cfg:cfgSlotMuxMxVcMphScccB": {
+"enum": {
+"0": "1/2"
+},
+"curto": true
+},
+"cfg:cfgSlotMuxMxVcMphScccC": {
+"enum": {
+"0": "1/2"
+},
+"curto": true
+},
+"cfg:cfgSlotMuxMxVcMphScccD": {
+"enum": {
+"0": "1/2"
+},
+"curto": true
+},
+"cfg:cfgSlotMuxMxVcMphBlockMode": {
+"enum": {
+"0": "0"
+},
+"curto": true
+},
+"cfg:cfgSlotMuxMxVcMphCodeMode": {
+"enum": {
+"0": "24"
+},
+"curto": true
+},
+"stat:statSysGenChassis": {
+"enum": {
+"1": "vr-1700-ac"
+}
+},
+"stat:statSysGenRefSource": {
+"enum": {
+"0": "ext-NTSC"
+}
+},
+"stat:statSysGenLedAlarm": {
+"enum": {
+"0": "none"
+}
+},
+"stat:statSysGenLedInput": {
+"enum": {
+"0": "none"
+}
+},
+"stat:statSysGenLedModule": {
+"enum": {
+"0": "none"
+}
+},
+"stat:statSysGenLedSystem": {
+"enum": {
+"0": "none"
+}
+},
+"stat:statSysGenModel": {
+"enum": {
+"11": "vr-1700-ac-ia"
+}
+},
+"stat:statSysMechFpdFlt": {
+"enum": {
+"0": "noFault"
+}
+},
+"stat:statSysMechFan1Flt": {
+"enum": {
+"0": "noFault"
+}
+},
+"stat:statSysMechFan2Flt": {
+"enum": {
+"0": "noFault"
+}
+},
+"stat:statSysMechPwrFlt": {
+"enum": {
+"0": "noFault"
+}
+},
+"stat:statSysMechPwr1Flt": {
+"enum": {
+"0": "noFault"
+}
+},
+"stat:statSysMechPwr1Pres": {
+"enum": {
+"0": "notPresent"
+}
+},
+"stat:statSysMechPwr2Flt": {
+"enum": {
+"0": "noFault"
+}
+},
+"stat:statSysMechPwr2Pres": {
+"enum": {
+"0": "notPresent"
+}
+},
+"stat:statSysMechVolt1Flt": {
+"enum": {
+"0": "noFault"
+}
+},
+"stat:statSysMechVolt2Flt": {
+"enum": {
+"0": "noFault"
+}
+},
+"stat:statSysMechVolt3Flt": {
+"enum": {
+"0": "noFault"
+}
+},
+"stat:statSysMechVolt4Flt": {
+"enum": {
+"0": "noFault"
+}
+},
+"stat:statSysIpEthLink": {
+"enum": {
+"8": "auto"
+}
+},
+"stat:statSysGpiStatus": {
+"enum": {
+"2": "unknown"
+}
+},
+"stat:statSysGpoFault": {
+"enum": {
+"0": "noFault"
+}
+},
+"stat:statSysGpoStatus": {
+"enum": {
+"2": "unknown"
+}
+},
+"stat:statSysSerMode": {
+"enum": {
+"0": "rs-232"
+}
+},
+"stat:statSysSerState": {
+"enum": {
+"0": "active"
+}
+},
+"stat:statSlotGenLed1": {
+"enum": {
+"0": "none"
+}
+},
+"stat:statSlotGenLed2": {
+"enum": {
+"0": "none"
+}
+},
+"stat:statSlotGenLed3": {
+"enum": {
+"0": "none"
+}
+},
+"stat:statSlotGenLed4": {
+"enum": {
+"0": "none"
+}
+},
+"stat:statSlotGenLed5": {
+"enum": {
+"0": "none"
+}
+},
+"stat:statSlotGenModel": {
+"enum": {
+"68": "sys-a22-std",
+"0": "none",
+"72": "aud-d14-enc-m",
+"93": "gbe-c11-vipa",
+"37": "tmx-m12-mux",
+"107": "enc-a21-hd-m",
+"120": "tmx-m14-tnl4"
+}
+},
+"stat:statSlotGenProtAvail": {
+"enum": {
+"0": "available",
+"2": "unneeded"
+}
+},
+"stat:statSlotGenSoftwareFlt": {
+"enum": {
+"0": "noFault"
+}
+},
+"stat:statSlotGenStatus": {
+"enum": {
+"6": "none"
+}
+},
+"stat:statSlotGenType": {
+"enum": {
+"67": "sys-a22",
+"0": "none",
+"69": "aud-d14",
+"42": "gbe-c11",
+"7": "tmx-m12",
+"102": "enc-a21",
+"119": "tmx-m14"
+}
+}
+}
+}

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Regente">
+  <title>Regente</title>
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14183A"/>
+      <stop offset="1" stop-color="#090B1F"/>
+    </linearGradient>
+    <linearGradient id="fio" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A5B4FC"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="fio2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C4B5FD"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="batuta" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#FDE68A"/>
+    </linearGradient>
+    <radialGradient id="brilho" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FBBF24" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#FBBF24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="116" fill="url(#fundo)"/>
+
+  <!-- trilhos do chassi -->
+  <g stroke="#262B57" stroke-width="2">
+    <line x1="96" y1="150" x2="416" y2="150"/>
+    <line x1="96" y1="256" x2="416" y2="256"/>
+    <line x1="96" y1="362" x2="416" y2="362"/>
+  </g>
+
+  <!-- cross-conexoes: cada origem regida para um destino -->
+  <g fill="none" stroke-linecap="round" stroke-width="16">
+    <path d="M128 150 C 250 150, 262 362, 384 362" stroke="url(#fio2)"/>
+    <path d="M128 256 C 250 256, 262 150, 384 150" stroke="url(#fio)"/>
+    <path d="M128 362 C 250 362, 262 256, 384 256" stroke="url(#fio)" opacity="0.75"/>
+  </g>
+
+  <!-- origens e destinos -->
+  <g fill="#0B0E26" stroke-width="12">
+    <circle cx="128" cy="150" r="26" stroke="#C4B5FD"/>
+    <circle cx="128" cy="256" r="26" stroke="#A5B4FC"/>
+    <circle cx="128" cy="362" r="26" stroke="#A5B4FC"/>
+    <circle cx="384" cy="150" r="26" stroke="#818CF8"/>
+    <circle cx="384" cy="256" r="26" stroke="#818CF8"/>
+    <circle cx="384" cy="362" r="26" stroke="#8B5CF6"/>
+  </g>
+
+  <!-- batuta do regente -->
+  <circle cx="322" cy="70" r="58" fill="url(#brilho)"/>
+  <line x1="190" y1="430" x2="322" y2="70" stroke="url(#batuta)" stroke-width="12" stroke-linecap="round"/>
+  <ellipse cx="186" cy="438" rx="20" ry="30" transform="rotate(20 186 438)" fill="#F59E0B"/>
+  <circle cx="322" cy="70" r="13" fill="#FEF3C7"/>
+</svg>

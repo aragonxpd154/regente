@@ -1,0 +1,53 @@
+# Publica uma versão nova: basta criar e enviar a tag.
+#   git tag v1.0.1 && git push origin v1.0.1
+# O GitHub roda os testes, gera o .deb e o instalador .run (com as dependências
+# dentro, sem nenhum arquivo dos fabricantes) e cria a Release com os SHA-256.
+name: release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Confere a versão da tag
+        run: |
+          TAG="${GITHUB_REF_NAME#v}"
+          CODIGO="$(python3 -c 'import regente; print(regente.__version__)')"
+          if [ "$TAG" != "$CODIGO" ]; then
+            echo "::error::A tag v$TAG não bate com regente/__init__.py ($CODIGO)"; exit 1
+          fi
+
+      - name: Testes
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Gera o .deb e o instalador .run
+        run: |
+          sudo apt-get update -qq
+          packaging/pacote-offline.sh
+
+      - name: Notas da versão (do CHANGELOG.md)
+        run: |
+          V="${GITHUB_REF_NAME#v}"
+          awk -v v="$V" '$0 ~ "^## "v"( |$)" {ok=1; next} /^## / && ok {exit} ok' CHANGELOG.md > notas.md
+          [ -s notas.md ] || echo "Regente $V" > notas.md
+          cat notas.md
+
+      - name: Cria a Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ARQS="dist/*.deb dist/*.deb.sha256 dist/*.run dist/*.run.sha256"
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" $ARQS --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" $ARQS \
+              --title "Regente ${GITHUB_REF_NAME#v}" --notes-file notas.md
+          fi

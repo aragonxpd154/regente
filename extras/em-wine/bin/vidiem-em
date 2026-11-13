@@ -1,0 +1,42 @@
+#!/bin/bash
+# Lancador do Harris Vidiem Element Management System no Linux (Wine).
+#   vidiem-em            abre o Vidiem EM
+#   vidiem-em --debug    abre gravando logs em ~/.local/share/vidiem-em/logs
+#   vidiem-em --pasta    abre a pasta de instalacao do Vidiem no gerenciador de arquivos
+BASE="${VIDIEM_HOME:-$HOME/.local/share/vidiem-em}"
+CONF="$BASE/vidiem.conf"
+[ -f "$CONF" ] && . "$CONF"
+VERSAO="${VIDIEM_VERSAO:-5.6.0}"
+
+export WINEPREFIX="$BASE/prefix"
+export WINEARCH=win32
+export PATH="$BASE/libexec:$PATH"
+export WINEDLLOVERRIDES="wsnmp32=n;winemenubuilder.exe=d"
+APP="$WINEPREFIX/drive_c/Program Files/Harris/Vidiem/$VERSAO"
+
+if [ ! -f "$APP/Program/Em.exe" ]; then
+    echo "Vidiem nao encontrado em $APP. Rode o instalar.sh primeiro." >&2
+    command -v notify-send >/dev/null && notify-send "Vidiem" "Instalacao nao encontrada. Rode o instalar.sh."
+    exit 1
+fi
+
+case "$1" in
+    --debug)
+        mkdir -p "$BASE/logs"
+        D=$(date +%Y%m%d-%H%M%S)
+        export VIDIEM_SNMP_LOG="$BASE/logs/snmp-$D.log"
+        export VIDIEM_NTLM_LOG="$BASE/logs/login-$D.log"
+        export WINEDEBUG="${WINEDEBUG:-err+all,fixme-all}"
+        echo "Logs em $BASE/logs (snmp-$D.log, login-$D.log, wine-$D.log)"
+        cd "$APP/Program" && exec wine Em.exe >"$BASE/logs/wine-$D.log" 2>&1
+        ;;
+    --pasta)
+        exec xdg-open "$APP"
+        ;;
+    -h|--help)
+        sed -n 2,6p "$0"; exit 0
+        ;;
+esac
+
+export WINEDEBUG="${WINEDEBUG:--all}"
+cd "$APP/Program" && exec wine Em.exe "$@"
