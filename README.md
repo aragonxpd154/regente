@@ -70,9 +70,9 @@ A MIB do NetVX, o catálogo de traps e os manuais pertencem à Harris/Imagine e 
 
 | Arquivo | De onde vem | Como importar |
 |---|---|---|
-| **MIB do NetVX** (`vr.mib` + `aastra.mib`) — obrigatória | zip do firmware do NetVX (`NetVx_Firmware_V8_x.zip`) | na primeira vez que o Regente abre, ele pede o zip (e acha sozinho se estiver em Downloads); ou **☰ › Importar MIB do NetVX…**; ou `regente importar-mib arquivo.zip` |
-| **Catálogo de traps** (`Trap.ini` + páginas de ajuda) — opcional | pacote/instalação do Vidiem EM | **☰ › Importar catálogo de traps…** (acha o EM no Wine sozinho); ou `regente importar-catalogo pacote-do-EM.tar.gz` |
-| **Lista de equipamentos** — opcional | pasta `Data/Devices` do Vidiem EM | **☰ › Importar dispositivos do Vidiem EM…** |
+| **MIB do NetVX** (`vr.mib` + `aastra.mib`) - obrigatória | zip do firmware do NetVX (`NetVx_Firmware_V8_x.zip`) | na primeira vez que o Regente abre, ele pede o zip (e acha sozinho se estiver em Downloads); ou **☰ › Importar MIB do NetVX…**; ou `regente importar-mib arquivo.zip` |
+| **Catálogo de traps** (`Trap.ini` + páginas de ajuda) - opcional | pacote/instalação do Vidiem EM | **☰ › Importar catálogo de traps…** (acha o EM no Wine sozinho); ou `regente importar-catalogo pacote-do-EM.tar.gz` |
+| **Lista de equipamentos** - opcional | pasta `Data/Devices` do Vidiem EM | **☰ › Importar dispositivos do Vidiem EM…** |
 
 Os arquivos ficam em `~/.local/share/regente/`. Sem o catálogo, as traps aparecem com a descrição da MIB e severidade estimada.
 
@@ -82,7 +82,7 @@ Os arquivos ficam em `~/.local/share/regente/`. Sem o catálogo, as traps aparec
 
 Precisa do Zorin OS 18 / Ubuntu 24.04 ou mais novo (GTK 4.14 e libadwaita 1.5).
 
-### Opção 1 — instalador completo (`.run`, com as dependências dentro)
+### Opção 1 - instalador completo (`.run`, com as dependências dentro)
 
 Baixe o `regente-<versão>-instalador.run` na página de [Releases](../../releases) e rode **sem sudo** (a senha é pedida só na hora de instalar):
 
@@ -92,13 +92,13 @@ sh regente-1.0.0-instalador.run
 
 Ele traz o Regente e as bibliotecas GTK4/libadwaita (só usa a internet se faltar alguma outra dependência), coloca o **Regente com o ícone no menu de aplicativos**, associa os arquivos `.vr` e, se o zip do firmware do NetVX estiver em Downloads, já importa a MIB.
 
-### Opção 2 — pacote `.deb`
+### Opção 2 - pacote `.deb`
 
 ```bash
 sudo apt install ./regente_1.0.0_all.deb
 ```
 
-### Opção 3 — a partir do código
+### Opção 3 - a partir do código
 
 ```bash
 git clone https://github.com/aragonxpd154/regente.git
@@ -106,7 +106,7 @@ cd regente
 ./instalar.sh --mib ~/Downloads/NetVx_Firmware_V8_4_7.zip
 ```
 
-### Opção 4 — sem instalar
+### Opção 4 - sem instalar
 
 ```bash
 git clone https://github.com/aragonxpd154/regente.git
