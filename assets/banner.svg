@@ -78,4 +78,12 @@
   <rect x="476" y="430" width="180" height="58" rx="10" fill="#0E1233" stroke="#2B3170"/>
   <text x="498" y="468" font-family="DejaVu Sans Mono" font-size="25" fill="#6B72A8">$ <tspan fill="#A5B4FC">regente</tspan></text>
   <text x="682" y="468" font-family="Inter" font-size="22" fill="#6B72A8">GTK4 · libadwaita · Zorin OS</text>
+  <g transform="translate(1062 552) scale(0.2)"><path d="M110 60 L128 34 L146 60 L156 200 H100 Z" fill="#EEF0FF"/>
+  <path d="M128 34 L146 60 L156 200 H128 Z" fill="#A9AFD6"/>
+  <rect x="84" y="208" width="88" height="16" rx="5" fill="#EEF0FF"/>
+  <g fill="none" stroke="#FBBF24" stroke-width="10" stroke-linecap="round">
+    <path d="M88 26 A 44 44 0 0 0 88 78"/><path d="M168 26 A 44 44 0 0 1 168 78"/>
+    <path d="M62 8 A 74 74 0 0 0 62 96" opacity=".55"/><path d="M194 8 A 74 74 0 0 1 194 96" opacity=".55"/>
+  </g></g>
+  <text x="1112" y="588" font-family="Inter Display" font-weight="700" font-size="30" fill="#EEF0FF">Obel<tspan fill="#FBBF24">Lab</tspan></text>
 </svg>
